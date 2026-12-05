@@ -9596,6 +9596,11 @@ Search.appendIndex(
             "summary": "Use\u0020MYSQLI_CLIENT_FOUND_ROWS",
             "url": "classes/CodeIgniter-Database-MySQLi-Connection.html#property_foundRows"
         },                {
+            "fqsen": "\\CodeIgniter\\Database\\MySQLi\\Connection\u003A\u003A\u0024connectError",
+            "name": "connectError",
+            "summary": "Error\u0020of\u0020the\u0020last\u0020connect\u0020attempt\u0020of\u0020this\u0020connection.",
+            "url": "classes/CodeIgniter-Database-MySQLi-Connection.html#property_connectError"
+        },                {
             "fqsen": "\\CodeIgniter\\Database\\MySQLi\\Connection\u003A\u003A\u0024transServerRolledBack",
             "name": "transServerRolledBack",
             "summary": "InnoDB\u0020errno\u00201213\u0020ended\u0020this\u0020transaction.",
