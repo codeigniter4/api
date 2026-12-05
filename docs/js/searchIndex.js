@@ -24621,6 +24621,46 @@ Search.appendIndex(
             "summary": "Retrieve\u0020the\u0020keys\u0020of\u0020all\u0020session\u0020data\u0020that\u0020have\u0020been\u0020marked\u0020as\u0020temporary\u0020data.",
             "url": "classes/CodeIgniter-Session-SessionInterface.html#method_getTempKeys"
         },                {
+            "fqsen": "\\CI_DEBUG",
+            "name": "CI_DEBUG",
+            "summary": "",
+            "url": "namespaces/default.html#constant_CI_DEBUG"
+        },                {
+            "fqsen": "\\HOMEPATH",
+            "name": "HOMEPATH",
+            "summary": "",
+            "url": "namespaces/default.html#constant_HOMEPATH"
+        },                {
+            "fqsen": "\\CONFIGPATH",
+            "name": "CONFIGPATH",
+            "summary": "",
+            "url": "namespaces/default.html#constant_CONFIGPATH"
+        },                {
+            "fqsen": "\\PUBLICPATH",
+            "name": "PUBLICPATH",
+            "summary": "",
+            "url": "namespaces/default.html#constant_PUBLICPATH"
+        },                {
+            "fqsen": "\\CIPATH",
+            "name": "CIPATH",
+            "summary": "",
+            "url": "namespaces/default.html#constant_CIPATH"
+        },                {
+            "fqsen": "\\FCPATH",
+            "name": "FCPATH",
+            "summary": "",
+            "url": "namespaces/default.html#constant_FCPATH"
+        },                {
+            "fqsen": "\\SUPPORTPATH",
+            "name": "SUPPORTPATH",
+            "summary": "",
+            "url": "namespaces/default.html#constant_SUPPORTPATH"
+        },                {
+            "fqsen": "\\COMPOSER_PATH",
+            "name": "COMPOSER_PATH",
+            "summary": "",
+            "url": "namespaces/default.html#constant_COMPOSER_PATH"
+        },                {
             "fqsen": "\\CodeIgniter\\Test\\CIUnitTestCase",
             "name": "CIUnitTestCase",
             "summary": "Framework\u0020test\u0020case\u0020for\u0020PHPUnit.",
@@ -26825,16 +26865,6 @@ Search.appendIndex(
             "name": "protectBracedQuotes",
             "summary": "whether\u0020or\u0020not\u0020to\u0020protect\u0020quotes\u0020within\u0020\u007B\u0020curly\u0020braces\u0020\u007D",
             "url": "classes/CodeIgniter-Typography-Typography.html#property_protectBracedQuotes"
-        },                {
-            "fqsen": "\\SUPPORTPATH",
-            "name": "SUPPORTPATH",
-            "summary": "",
-            "url": "namespaces/default.html#constant_SUPPORTPATH"
-        },                {
-            "fqsen": "\\COMPOSER_PATH",
-            "name": "COMPOSER_PATH",
-            "summary": "",
-            "url": "namespaces/default.html#constant_COMPOSER_PATH"
         },                {
             "fqsen": "\\CodeIgniter\\Validation\\CreditCardRules",
             "name": "CreditCardRules",
