@@ -28066,10 +28066,35 @@ Search.appendIndex(
             "summary": "Sets\u0020several\u0020pieces\u0020of\u0020view\u0020data\u0020at\u0020once.",
             "url": "classes/CodeIgniter-View-Parser.html#method_setData"
         },                {
+            "fqsen": "\\CodeIgniter\\View\\Parser\u003A\u003AsetVar\u0028\u0029",
+            "name": "setVar",
+            "summary": "Sets\u0020a\u0020single\u0020piece\u0020of\u0020view\u0020data.",
+            "url": "classes/CodeIgniter-View-Parser.html#method_setVar"
+        },                {
+            "fqsen": "\\CodeIgniter\\View\\Parser\u003A\u003AresetData\u0028\u0029",
+            "name": "resetData",
+            "summary": "Removes\u0020all\u0020of\u0020the\u0020view\u0020data\u0020from\u0020the\u0020system.",
+            "url": "classes/CodeIgniter-View-Parser.html#method_resetData"
+        },                {
             "fqsen": "\\CodeIgniter\\View\\Parser\u003A\u003Aparse\u0028\u0029",
             "name": "parse",
             "summary": "Parse\u0020a\u0020template",
             "url": "classes/CodeIgniter-View-Parser.html#method_parse"
+        },                {
+            "fqsen": "\\CodeIgniter\\View\\Parser\u003A\u003AsynchronizeSavedDataContexts\u0028\u0029",
+            "name": "synchronizeSavedDataContexts",
+            "summary": "Adopts\u0020the\u0020current\u0020escaping\u0020contexts\u0020as\u0020the\u0020saved\u0020ones\u0020when\u0020a\u0020render\nfinished\u0020without\u0020updating\u0020them,\u0020e.g.\u0020a\u0020subclass\u0020overriding\u0020render\u0028\u0029\nor\u0020renderString\u0028\u0029.\u0020Such\u0020a\u0020render\u0020may\u0020have\u0020saved\u0020the\u0020data,\u0020so\u0020restoring\nthe\u0020older\u0020contexts\u0020could\u0020apply\u0020them\u0020to\u0020the\u0020newer\u0020values.",
+            "url": "classes/CodeIgniter-View-Parser.html#method_synchronizeSavedDataContexts"
+        },                {
+            "fqsen": "\\CodeIgniter\\View\\Parser\u003A\u003ArestoreSavedDataContexts\u0028\u0029",
+            "name": "restoreSavedDataContexts",
+            "summary": "Replaces\u0020the\u0020escaping\u0020contexts\u0020with\u0020the\u0020saved\u0020ones\u0020after\u0020rendering.",
+            "url": "classes/CodeIgniter-View-Parser.html#method_restoreSavedDataContexts"
+        },                {
+            "fqsen": "\\CodeIgniter\\View\\Parser\u003A\u003AapplicableDataContexts\u0028\u0029",
+            "name": "applicableDataContexts",
+            "summary": "Returns\u0020the\u0020escaping\u0020contexts\u0020applicable\u0020to\u0020the\u0020given\u0020data.",
+            "url": "classes/CodeIgniter-View-Parser.html#method_applicableDataContexts"
         },                {
             "fqsen": "\\CodeIgniter\\View\\Parser\u003A\u003AparseTemplate\u0028\u0029",
             "name": "parseTemplate",
@@ -28200,6 +28225,26 @@ Search.appendIndex(
             "name": "dataContexts",
             "summary": "Stores\u0020the\u0020context\u0020for\u0020each\u0020data\u0020element\nwhen\u0020set\u0020by\u0020\u0060setData\u0060\u0020so\u0020the\u0020context\u0020is\u0020respected.",
             "url": "classes/CodeIgniter-View-Parser.html#property_dataContexts"
+        },                {
+            "fqsen": "\\CodeIgniter\\View\\Parser\u003A\u003A\u0024dataContextValues",
+            "name": "dataContextValues",
+            "summary": "The\u0020values\u0020the\u0020escaping\u0020contexts\u0020in\u0020\u0024dataContexts\u0020were\u0020assigned\u0020for.",
+            "url": "classes/CodeIgniter-View-Parser.html#property_dataContextValues"
+        },                {
+            "fqsen": "\\CodeIgniter\\View\\Parser\u003A\u003A\u0024savedDataContexts",
+            "name": "savedDataContexts",
+            "summary": "Escaping\u0020contexts\u0020belonging\u0020to\u0020the\u0020saved\u0020view\u0020data.",
+            "url": "classes/CodeIgniter-View-Parser.html#property_savedDataContexts"
+        },                {
+            "fqsen": "\\CodeIgniter\\View\\Parser\u003A\u003A\u0024savedDataContextValues",
+            "name": "savedDataContextValues",
+            "summary": "The\u0020values\u0020the\u0020escaping\u0020contexts\u0020in\u0020\u0024savedDataContexts\u0020were\u0020assigned\u0020for.",
+            "url": "classes/CodeIgniter-View-Parser.html#property_savedDataContextValues"
+        },                {
+            "fqsen": "\\CodeIgniter\\View\\Parser\u003A\u003A\u0024renderDataContexts",
+            "name": "renderDataContexts",
+            "summary": "Escaping\u0020contexts\u0020for\u0020the\u0020data\u0020snapshot\u0020currently\u0020being\u0020parsed.",
+            "url": "classes/CodeIgniter-View-Parser.html#property_renderDataContexts"
         },                {
             "fqsen": "\\CodeIgniter\\View\\Parser\u003A\u003A\u0024replacementTokens",
             "name": "replacementTokens",

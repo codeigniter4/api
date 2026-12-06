@@ -469,6 +469,20 @@ if any.</dd>
 </dt>
 
             <dt class="phpdocumentor-table-of-contents__entry -property -private">
+    <a class="" href="classes/CodeIgniter-View-Parser.html#property_dataContextValues">$dataContextValues</a>
+    <span>
+                        &nbsp;: array&lt;string, mixed&gt;            </span>
+</dt>
+<dd>The values the escaping contexts in $dataContexts were assigned for.</dd>
+
+            <dt class="phpdocumentor-table-of-contents__entry -property -private">
+    <a class="" href="classes/CodeIgniter-View-Parser.html#property_renderDataContexts">$renderDataContexts</a>
+    <span>
+                        &nbsp;: array&lt;string, mixed&gt;|null            </span>
+</dt>
+<dd>Escaping contexts for the data snapshot currently being parsed.</dd>
+
+            <dt class="phpdocumentor-table-of-contents__entry -property -private">
     <a class="" href="classes/CodeIgniter-View-Parser.html#property_replacementTokenPrefix">$replacementTokenPrefix</a>
     <span>
                         &nbsp;: string|null            </span>
@@ -489,6 +503,20 @@ cannot be interpreted as Parser syntax by a later substitution pass.</dd>
 </dt>
 <dd>Whether conditionals in the template being parsed are restricted
 to variables, literals, arithmetic, comparison and logical operators.</dd>
+
+            <dt class="phpdocumentor-table-of-contents__entry -property -private">
+    <a class="" href="classes/CodeIgniter-View-Parser.html#property_savedDataContexts">$savedDataContexts</a>
+    <span>
+                        &nbsp;: array&lt;string, mixed&gt;            </span>
+</dt>
+<dd>Escaping contexts belonging to the saved view data.</dd>
+
+            <dt class="phpdocumentor-table-of-contents__entry -property -private">
+    <a class="" href="classes/CodeIgniter-View-Parser.html#property_savedDataContextValues">$savedDataContextValues</a>
+    <span>
+                        &nbsp;: array&lt;string, mixed&gt;            </span>
+</dt>
+<dd>The values the escaping contexts in $savedDataContexts were assigned for.</dd>
 
     </dl>
 
@@ -591,7 +619,7 @@ during the execution. Used primarily in the Debug Toolbar.</dd>
 <dd>Parse a String</dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a class="" href="classes/CodeIgniter-View-View.html#method_resetData">resetData()</a>
+    <a class="" href="classes/CodeIgniter-View-Parser.html#method_resetData">resetData()</a>
     <span>
                                 &nbsp;: <a href="classes/CodeIgniter-View-RendererInterface.html"><abbr title="\CodeIgniter\View\RendererInterface">RendererInterface</abbr></a>    </span>
 </dt>
@@ -626,7 +654,7 @@ during the execution. Used primarily in the Debug Toolbar.</dd>
 <dd>Over-ride the substitution field delimiters.</dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a class="" href="classes/CodeIgniter-View-View.html#method_setVar">setVar()</a>
+    <a class="" href="classes/CodeIgniter-View-Parser.html#method_setVar">setVar()</a>
     <span>
                                 &nbsp;: <a href="classes/CodeIgniter-View-RendererInterface.html"><abbr title="\CodeIgniter\View\RendererInterface">RendererInterface</abbr></a>    </span>
 </dt>
@@ -743,6 +771,13 @@ pass so we don&#039;t try to parse it later.</dd>
 for escaping brackets.</dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -private">
+    <a class="" href="classes/CodeIgniter-View-Parser.html#method_applicableDataContexts">applicableDataContexts()</a>
+    <span>
+                                &nbsp;: array&lt;string, mixed&gt;    </span>
+</dt>
+<dd>Returns the escaping contexts applicable to the given data.</dd>
+
+            <dt class="phpdocumentor-table-of-contents__entry -method -private">
     <a class="" href="classes/CodeIgniter-View-Parser.html#method_isRestrictedCondition">isRestrictedCondition()</a>
     <span>
                                 &nbsp;: bool    </span>
@@ -762,6 +797,23 @@ literals, arithmetic, comparison and logical operators, and grouping parentheses
                                 &nbsp;: string    </span>
 </dt>
 <dd>Keeps rendered data opaque until all template processing is complete.</dd>
+
+            <dt class="phpdocumentor-table-of-contents__entry -method -private">
+    <a class="" href="classes/CodeIgniter-View-Parser.html#method_restoreSavedDataContexts">restoreSavedDataContexts()</a>
+    <span>
+                                &nbsp;: void    </span>
+</dt>
+<dd>Replaces the escaping contexts with the saved ones after rendering.</dd>
+
+            <dt class="phpdocumentor-table-of-contents__entry -method -private">
+    <a class="" href="classes/CodeIgniter-View-Parser.html#method_synchronizeSavedDataContexts">synchronizeSavedDataContexts()</a>
+    <span>
+                                &nbsp;: void    </span>
+</dt>
+<dd>Adopts the current escaping contexts as the saved ones when a render
+finished without updating them, e.g. a subclass overriding render()
+or renderString(). Such a render may have saved the data, so restoring
+the older contexts could apply them to the newer values.</dd>
 
     </dl>
 
@@ -1597,7 +1649,7 @@ if any.</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="system/View/Parser.php"><a href="files/system-view-parser.html"><abbr title="system/View/Parser.php">Parser.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">87</span>
+    <span class="phpdocumentor-element-found-in__line">116</span>
 
     </aside>
 
@@ -1624,6 +1676,84 @@ if any.</p>
             -private
                                                                     "
 >
+    <h4 class="phpdocumentor-element__name" id="property_dataContextValues">
+        $dataContextValues
+        <a href="classes/CodeIgniter-View-Parser.html#property_dataContextValues" class="headerlink"><i class="fas fa-link"></i></a>
+
+        <span class="phpdocumentor-element__modifiers">
+                                            </span>
+    </h4>
+    <aside class="phpdocumentor-element-found-in">
+    <abbr class="phpdocumentor-element-found-in__file" title="system/View/Parser.php"><a href="files/system-view-parser.html"><abbr title="system/View/Parser.php">Parser.php</abbr></a></abbr>
+    :
+    <span class="phpdocumentor-element-found-in__line">80</span>
+
+    </aside>
+
+        <p class="phpdocumentor-summary">The values the escaping contexts in $dataContexts were assigned for.</p>
+
+    
+    <code class="phpdocumentor-code phpdocumentor-signature ">
+        <span class="phpdocumentor-signature__visibility">private</span>
+            <span class="phpdocumentor-signature__type">array&lt;string, mixed&gt;</span>
+    <span class="phpdocumentor-signature__name">$dataContextValues</span>
+     = <span class="phpdocumentor-signature__default-value">[]</span></code>
+
+        <section class="phpdocumentor-description"><p>A <code class="prettyprint">raw</code> context applies only while the rendered value is still that value.</p>
+</section>
+
+    
+    
+
+        
+        
+
+</article>
+                    <article
+        class="
+            phpdocumentor-element
+            -property
+            -private
+                                                                    "
+>
+    <h4 class="phpdocumentor-element__name" id="property_renderDataContexts">
+        $renderDataContexts
+        <a href="classes/CodeIgniter-View-Parser.html#property_renderDataContexts" class="headerlink"><i class="fas fa-link"></i></a>
+
+        <span class="phpdocumentor-element__modifiers">
+                                            </span>
+    </h4>
+    <aside class="phpdocumentor-element-found-in">
+    <abbr class="phpdocumentor-element-found-in__file" title="system/View/Parser.php"><a href="files/system-view-parser.html"><abbr title="system/View/Parser.php">Parser.php</abbr></a></abbr>
+    :
+    <span class="phpdocumentor-element-found-in__line">101</span>
+
+    </aside>
+
+        <p class="phpdocumentor-summary">Escaping contexts for the data snapshot currently being parsed.</p>
+
+    
+    <code class="phpdocumentor-code phpdocumentor-signature ">
+        <span class="phpdocumentor-signature__visibility">private</span>
+            <span class="phpdocumentor-signature__type">array&lt;string, mixed&gt;|null</span>
+    <span class="phpdocumentor-signature__name">$renderDataContexts</span>
+     = <span class="phpdocumentor-signature__default-value">null</span></code>
+
+    
+    
+    
+
+        
+        
+
+</article>
+                    <article
+        class="
+            phpdocumentor-element
+            -property
+            -private
+                                                                    "
+>
     <h4 class="phpdocumentor-element__name" id="property_replacementTokenPrefix">
         $replacementTokenPrefix
         <a href="classes/CodeIgniter-View-Parser.html#property_replacementTokenPrefix" class="headerlink"><i class="fas fa-link"></i></a>
@@ -1634,7 +1764,7 @@ if any.</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="system/View/Parser.php"><a href="files/system-view-parser.html"><abbr title="system/View/Parser.php">Parser.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">82</span>
+    <span class="phpdocumentor-element-found-in__line">111</span>
 
     </aside>
 
@@ -1671,7 +1801,7 @@ if any.</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="system/View/Parser.php"><a href="files/system-view-parser.html"><abbr title="system/View/Parser.php">Parser.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">80</span>
+    <span class="phpdocumentor-element-found-in__line">109</span>
 
     </aside>
 
@@ -1710,7 +1840,7 @@ cannot be interpreted as Parser syntax by a later substitution pass.</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="system/View/Parser.php"><a href="files/system-view-parser.html"><abbr title="system/View/Parser.php">Parser.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">93</span>
+    <span class="phpdocumentor-element-found-in__line">122</span>
 
     </aside>
 
@@ -1723,6 +1853,82 @@ to variables, literals, arithmetic, comparison and logical operators.</p>
             <span class="phpdocumentor-signature__type">bool</span>
     <span class="phpdocumentor-signature__name">$restrictConditionals</span>
      = <span class="phpdocumentor-signature__default-value">false</span></code>
+
+    
+    
+    
+
+        
+        
+
+</article>
+                    <article
+        class="
+            phpdocumentor-element
+            -property
+            -private
+                                                                    "
+>
+    <h4 class="phpdocumentor-element__name" id="property_savedDataContexts">
+        $savedDataContexts
+        <a href="classes/CodeIgniter-View-Parser.html#property_savedDataContexts" class="headerlink"><i class="fas fa-link"></i></a>
+
+        <span class="phpdocumentor-element__modifiers">
+                                            </span>
+    </h4>
+    <aside class="phpdocumentor-element-found-in">
+    <abbr class="phpdocumentor-element-found-in__file" title="system/View/Parser.php"><a href="files/system-view-parser.html"><abbr title="system/View/Parser.php">Parser.php</abbr></a></abbr>
+    :
+    <span class="phpdocumentor-element-found-in__line">87</span>
+
+    </aside>
+
+        <p class="phpdocumentor-summary">Escaping contexts belonging to the saved view data.</p>
+
+    
+    <code class="phpdocumentor-code phpdocumentor-signature ">
+        <span class="phpdocumentor-signature__visibility">private</span>
+            <span class="phpdocumentor-signature__type">array&lt;string, mixed&gt;</span>
+    <span class="phpdocumentor-signature__name">$savedDataContexts</span>
+     = <span class="phpdocumentor-signature__default-value">[]</span></code>
+
+    
+    
+    
+
+        
+        
+
+</article>
+                    <article
+        class="
+            phpdocumentor-element
+            -property
+            -private
+                                                                    "
+>
+    <h4 class="phpdocumentor-element__name" id="property_savedDataContextValues">
+        $savedDataContextValues
+        <a href="classes/CodeIgniter-View-Parser.html#property_savedDataContextValues" class="headerlink"><i class="fas fa-link"></i></a>
+
+        <span class="phpdocumentor-element__modifiers">
+                                            </span>
+    </h4>
+    <aside class="phpdocumentor-element-found-in">
+    <abbr class="phpdocumentor-element-found-in__file" title="system/View/Parser.php"><a href="files/system-view-parser.html"><abbr title="system/View/Parser.php">Parser.php</abbr></a></abbr>
+    :
+    <span class="phpdocumentor-element-found-in__line">94</span>
+
+    </aside>
+
+        <p class="phpdocumentor-summary">The values the escaping contexts in $savedDataContexts were assigned for.</p>
+
+    
+    <code class="phpdocumentor-code phpdocumentor-signature ">
+        <span class="phpdocumentor-signature__visibility">private</span>
+            <span class="phpdocumentor-signature__type">array&lt;string, mixed&gt;</span>
+    <span class="phpdocumentor-signature__name">$savedDataContextValues</span>
+     = <span class="phpdocumentor-signature__default-value">[]</span></code>
 
     
     
@@ -1754,7 +1960,7 @@ to variables, literals, arithmetic, comparison and logical operators.</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="system/View/Parser.php"><a href="files/system-view-parser.html"><abbr title="system/View/Parser.php">Parser.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">100</span>
+    <span class="phpdocumentor-element-found-in__line">129</span>
 
     </aside>
 
@@ -1827,7 +2033,7 @@ to variables, literals, arithmetic, comparison and logical operators.</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="system/View/Parser.php"><a href="files/system-view-parser.html"><abbr title="system/View/Parser.php">Parser.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">885</span>
+    <span class="phpdocumentor-element-found-in__line">1049</span>
 
     </aside>
 
@@ -2182,7 +2388,7 @@ during the execution. Used primarily in the Debug Toolbar.</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="system/View/Parser.php"><a href="files/system-view-parser.html"><abbr title="system/View/Parser.php">Parser.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">487</span>
+    <span class="phpdocumentor-element-found-in__line">649</span>
 
     </aside>
 
@@ -2231,7 +2437,7 @@ during the execution. Used primarily in the Debug Toolbar.</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="system/View/Parser.php"><a href="files/system-view-parser.html"><abbr title="system/View/Parser.php">Parser.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">897</span>
+    <span class="phpdocumentor-element-found-in__line">1061</span>
 
     </aside>
 
@@ -2280,7 +2486,7 @@ during the execution. Used primarily in the Debug Toolbar.</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="system/View/Parser.php"><a href="files/system-view-parser.html"><abbr title="system/View/Parser.php">Parser.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">123</span>
+    <span class="phpdocumentor-element-found-in__line">152</span>
 
     </aside>
 
@@ -2415,7 +2621,7 @@ if false, cleans the data after displaying.</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="system/View/Parser.php"><a href="files/system-view-parser.html"><abbr title="system/View/Parser.php">Parser.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">187</span>
+    <span class="phpdocumentor-element-found-in__line">221</span>
 
     </aside>
 
@@ -2483,13 +2689,13 @@ if null, uses the config setting.</p>
 >
     <h4 class="phpdocumentor-element__name" id="method_resetData">
         resetData()
-        <a href="classes/CodeIgniter-View-View.html#method_resetData" class="headerlink"><i class="fas fa-link"></i></a>
+        <a href="classes/CodeIgniter-View-Parser.html#method_resetData" class="headerlink"><i class="fas fa-link"></i></a>
 
     </h4>
     <aside class="phpdocumentor-element-found-in">
-    <abbr class="phpdocumentor-element-found-in__file" title="system/View/View.php"><a href="files/system-view-view.html"><abbr title="system/View/View.php">View.php</abbr></a></abbr>
+    <abbr class="phpdocumentor-element-found-in__file" title="system/View/Parser.php"><a href="files/system-view-parser.html"><abbr title="system/View/Parser.php">Parser.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">392</span>
+    <span class="phpdocumentor-element-found-in__line">302</span>
 
     </aside>
 
@@ -2575,7 +2781,7 @@ if null, uses the config setting.</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="system/View/Parser.php"><a href="files/system-view-parser.html"><abbr title="system/View/Parser.php">Parser.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">656</span>
+    <span class="phpdocumentor-element-found-in__line">818</span>
 
     </aside>
 
@@ -2631,7 +2837,7 @@ if null, uses the config setting.</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="system/View/Parser.php"><a href="files/system-view-parser.html"><abbr title="system/View/Parser.php">Parser.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">217</span>
+    <span class="phpdocumentor-element-found-in__line">256</span>
 
     </aside>
 
@@ -2694,7 +2900,7 @@ If 'raw', no escaping will happen.</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="system/View/Parser.php"><a href="files/system-view-parser.html"><abbr title="system/View/Parser.php">Parser.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">642</span>
+    <span class="phpdocumentor-element-found-in__line">804</span>
 
     </aside>
 
@@ -2744,13 +2950,13 @@ If 'raw', no escaping will happen.</p>
 >
     <h4 class="phpdocumentor-element__name" id="method_setVar">
         setVar()
-        <a href="classes/CodeIgniter-View-View.html#method_setVar" class="headerlink"><i class="fas fa-link"></i></a>
+        <a href="classes/CodeIgniter-View-Parser.html#method_setVar" class="headerlink"><i class="fas fa-link"></i></a>
 
     </h4>
     <aside class="phpdocumentor-element-found-in">
-    <abbr class="phpdocumentor-element-found-in__file" title="system/View/View.php"><a href="files/system-view-view.html"><abbr title="system/View/View.php">View.php</abbr></a></abbr>
+    <abbr class="phpdocumentor-element-found-in__file" title="system/View/Parser.php"><a href="files/system-view-parser.html"><abbr title="system/View/Parser.php">Parser.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">377</span>
+    <span class="phpdocumentor-element-found-in__line">285</span>
 
     </aside>
 
@@ -2758,7 +2964,7 @@ If 'raw', no escaping will happen.</p>
 
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">public</span>
-                    <span class="phpdocumentor-signature__name">setVar</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$name</span></span><span class="phpdocumentor-signature__argument"><span>[</span><span>, </span><span class="phpdocumentor-signature__argument__type">mixed&nbsp;</span><span class="phpdocumentor-signature__argument__name">$value</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">null</span><span> ]</span></span><span class="phpdocumentor-signature__argument"><span>[</span><span>, </span><span class="phpdocumentor-signature__argument__type">"attr"|"css"|"html"|"js"|"raw"|"url"|null&nbsp;</span><span class="phpdocumentor-signature__argument__name">$context</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">null</span><span> ]</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type"><a href="classes/CodeIgniter-View-RendererInterface.html"><abbr title="\CodeIgniter\View\RendererInterface">RendererInterface</abbr></a></span></code>
+                    <span class="phpdocumentor-signature__name">setVar</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$name</span></span><span class="phpdocumentor-signature__argument"><span>[</span><span>, </span><span class="phpdocumentor-signature__argument__type">mixed&nbsp;</span><span class="phpdocumentor-signature__argument__name">$value</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">null</span><span> ]</span></span><span class="phpdocumentor-signature__argument"><span>[</span><span>, </span><span class="phpdocumentor-signature__argument__type">string|null&nbsp;</span><span class="phpdocumentor-signature__argument__name">$context</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">null</span><span> ]</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type"><a href="classes/CodeIgniter-View-RendererInterface.html"><abbr title="\CodeIgniter\View\RendererInterface">RendererInterface</abbr></a></span></code>
 
     <div class="phpdocumentor-label-line">
         </div>
@@ -2782,7 +2988,7 @@ If 'raw', no escaping will happen.</p>
             </dd>
                     <dt class="phpdocumentor-argument-list__entry">
                 <span class="phpdocumentor-argument-list__argument__name">$context</span>
-                : <span class="phpdocumentor-argument-list__argument__type">"attr"|"css"|"html"|"js"|"raw"|"url"|null</span>
+                : <span class="phpdocumentor-argument-list__argument__type">string|null</span>
                  = <span class="phpdocumentor-argument-list__argument__default-value">null</span>            </dt>
             <dd class="phpdocumentor-argument-list__definition">
                     <section class="phpdocumentor-description"><p>The context to escape it for.
@@ -2816,7 +3022,7 @@ If 'raw', no escaping will happen.</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="system/View/Parser.php"><a href="files/system-view-parser.html"><abbr title="system/View/Parser.php">Parser.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">740</span>
+    <span class="phpdocumentor-element-found-in__line">902</span>
 
     </aside>
 
@@ -2865,7 +3071,7 @@ If 'raw', no escaping will happen.</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="system/View/Parser.php"><a href="files/system-view-parser.html"><abbr title="system/View/Parser.php">Parser.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">775</span>
+    <span class="phpdocumentor-element-found-in__line">939</span>
 
     </aside>
 
@@ -2972,7 +3178,7 @@ view decorators.</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="system/View/Parser.php"><a href="files/system-view-parser.html"><abbr title="system/View/Parser.php">Parser.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">464</span>
+    <span class="phpdocumentor-element-found-in__line">626</span>
 
     </aside>
 
@@ -3081,7 +3287,7 @@ those blocks of the page are not touched by parsing.</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="system/View/Parser.php"><a href="files/system-view-parser.html"><abbr title="system/View/Parser.php">Parser.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">912</span>
+    <span class="phpdocumentor-element-found-in__line">1076</span>
 
     </aside>
 
@@ -3131,7 +3337,7 @@ toArray() methods on an object.</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="system/View/Parser.php"><a href="files/system-view-parser.html"><abbr title="system/View/Parser.php">Parser.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">248</span>
+    <span class="phpdocumentor-element-found-in__line">323</span>
 
     </aside>
 
@@ -3199,7 +3405,7 @@ replacing them with the data in the second param</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="system/View/Parser.php"><a href="files/system-view-parser.html"><abbr title="system/View/Parser.php">Parser.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">455</span>
+    <span class="phpdocumentor-element-found-in__line">617</span>
 
     </aside>
 
@@ -3250,7 +3456,7 @@ replacing them with the data in the second param</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="system/View/Parser.php"><a href="files/system-view-parser.html"><abbr title="system/View/Parser.php">Parser.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">506</span>
+    <span class="phpdocumentor-element-found-in__line">668</span>
 
     </aside>
 
@@ -3307,7 +3513,7 @@ pass so we don&#039;t try to parse it later.</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="system/View/Parser.php"><a href="files/system-view-parser.html"><abbr title="system/View/Parser.php">Parser.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">367</span>
+    <span class="phpdocumentor-element-found-in__line">518</span>
 
     </aside>
 
@@ -3372,7 +3578,7 @@ pass so we don&#039;t try to parse it later.</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="system/View/Parser.php"><a href="files/system-view-parser.html"><abbr title="system/View/Parser.php">Parser.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">820</span>
+    <span class="phpdocumentor-element-found-in__line">984</span>
 
     </aside>
 
@@ -3423,7 +3629,7 @@ pass so we don&#039;t try to parse it later.</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="system/View/Parser.php"><a href="files/system-view-parser.html"><abbr title="system/View/Parser.php">Parser.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">349</span>
+    <span class="phpdocumentor-element-found-in__line">500</span>
 
     </aside>
 
@@ -3479,7 +3685,7 @@ pass so we don&#039;t try to parse it later.</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="system/View/Parser.php"><a href="files/system-view-parser.html"><abbr title="system/View/Parser.php">Parser.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">720</span>
+    <span class="phpdocumentor-element-found-in__line">882</span>
 
     </aside>
 
@@ -3586,7 +3792,7 @@ pass so we don&#039;t try to parse it later.</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="system/View/Parser.php"><a href="files/system-view-parser.html"><abbr title="system/View/Parser.php">Parser.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">672</span>
+    <span class="phpdocumentor-element-found-in__line">834</span>
 
     </aside>
 
@@ -3649,6 +3855,59 @@ for escaping brackets.</p>
             -private
                                                         "
 >
+    <h4 class="phpdocumentor-element__name" id="method_applicableDataContexts">
+        applicableDataContexts()
+        <a href="classes/CodeIgniter-View-Parser.html#method_applicableDataContexts" class="headerlink"><i class="fas fa-link"></i></a>
+
+    </h4>
+    <aside class="phpdocumentor-element-found-in">
+    <abbr class="phpdocumentor-element-found-in__file" title="system/View/Parser.php"><a href="files/system-view-parser.html"><abbr title="system/View/Parser.php">Parser.php</abbr></a></abbr>
+    :
+    <span class="phpdocumentor-element-found-in__line">410</span>
+
+    </aside>
+
+        <p class="phpdocumentor-summary">Returns the escaping contexts applicable to the given data.</p>
+
+    <code class="phpdocumentor-code phpdocumentor-signature ">
+    <span class="phpdocumentor-signature__visibility">private</span>
+                    <span class="phpdocumentor-signature__name">applicableDataContexts</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__type">array&lt;string, mixed&gt;&nbsp;</span><span class="phpdocumentor-signature__argument__name">$data</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">array&lt;string, mixed&gt;</span></code>
+
+    <div class="phpdocumentor-label-line">
+        </div>
+    
+        <section class="phpdocumentor-description"><p>A <code class="prettyprint">raw</code> context is dropped when the value it was assigned for has been
+replaced, so it cannot disable escaping for a different, possibly
+untrusted, value. Other contexts still escape any value.</p>
+</section>
+
+        <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
+    <dl class="phpdocumentor-argument-list">
+                    <dt class="phpdocumentor-argument-list__entry">
+                <span class="phpdocumentor-argument-list__argument__name">$data</span>
+                : <span class="phpdocumentor-argument-list__argument__type">array&lt;string, mixed&gt;</span>
+                            </dt>
+            <dd class="phpdocumentor-argument-list__definition">
+                
+            </dd>
+            </dl>
+
+    
+
+        
+    
+            <section>
+        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
+        <span class="phpdocumentor-signature__response_type">array&lt;string, mixed&gt;</span>
+            </section>
+
+</article>
+                    <article
+        class="phpdocumentor-element
+            -method
+            -private
+                                                        "
+>
     <h4 class="phpdocumentor-element__name" id="method_isRestrictedCondition">
         isRestrictedCondition()
         <a href="classes/CodeIgniter-View-Parser.html#method_isRestrictedCondition" class="headerlink"><i class="fas fa-link"></i></a>
@@ -3657,7 +3916,7 @@ for escaping brackets.</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="system/View/Parser.php"><a href="files/system-view-parser.html"><abbr title="system/View/Parser.php">Parser.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">579</span>
+    <span class="phpdocumentor-element-found-in__line">741</span>
 
     </aside>
 
@@ -3707,7 +3966,7 @@ literals, arithmetic, comparison and logical operators, and grouping parentheses
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="system/View/Parser.php"><a href="files/system-view-parser.html"><abbr title="system/View/Parser.php">Parser.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">276</span>
+    <span class="phpdocumentor-element-found-in__line">427</span>
 
     </aside>
 
@@ -3769,7 +4028,7 @@ literals, arithmetic, comparison and logical operators, and grouping parentheses
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="system/View/Parser.php"><a href="files/system-view-parser.html"><abbr title="system/View/Parser.php">Parser.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">703</span>
+    <span class="phpdocumentor-element-found-in__line">865</span>
 
     </aside>
 
@@ -3803,6 +4062,84 @@ literals, arithmetic, comparison and logical operators, and grouping parentheses
         <span class="phpdocumentor-signature__response_type">string</span>
             </section>
 
+</article>
+                    <article
+        class="phpdocumentor-element
+            -method
+            -private
+                                                        "
+>
+    <h4 class="phpdocumentor-element__name" id="method_restoreSavedDataContexts">
+        restoreSavedDataContexts()
+        <a href="classes/CodeIgniter-View-Parser.html#method_restoreSavedDataContexts" class="headerlink"><i class="fas fa-link"></i></a>
+
+    </h4>
+    <aside class="phpdocumentor-element-found-in">
+    <abbr class="phpdocumentor-element-found-in__file" title="system/View/Parser.php"><a href="files/system-view-parser.html"><abbr title="system/View/Parser.php">Parser.php</abbr></a></abbr>
+    :
+    <span class="phpdocumentor-element-found-in__line">376</span>
+
+    </aside>
+
+        <p class="phpdocumentor-summary">Replaces the escaping contexts with the saved ones after rendering.</p>
+
+    <code class="phpdocumentor-code phpdocumentor-signature ">
+    <span class="phpdocumentor-signature__visibility">private</span>
+                    <span class="phpdocumentor-signature__name">restoreSavedDataContexts</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">void</span></code>
+
+    <div class="phpdocumentor-label-line">
+        </div>
+    
+        <section class="phpdocumentor-description"><p>A saved <code class="prettyprint">raw</code> context does not replace a pending non-raw context when
+the saved data already holds the pending value, e.g. because a subclass
+saved it directly. That value was last assigned with escaping, so the
+saved <code class="prettyprint">raw</code> context may belong to an earlier, identical value.</p>
+</section>
+
+    
+    
+
+        
+    
+    
+</article>
+                    <article
+        class="phpdocumentor-element
+            -method
+            -private
+                                                        "
+>
+    <h4 class="phpdocumentor-element__name" id="method_synchronizeSavedDataContexts">
+        synchronizeSavedDataContexts()
+        <a href="classes/CodeIgniter-View-Parser.html#method_synchronizeSavedDataContexts" class="headerlink"><i class="fas fa-link"></i></a>
+
+    </h4>
+    <aside class="phpdocumentor-element-found-in">
+    <abbr class="phpdocumentor-element-found-in__file" title="system/View/Parser.php"><a href="files/system-view-parser.html"><abbr title="system/View/Parser.php">Parser.php</abbr></a></abbr>
+    :
+    <span class="phpdocumentor-element-found-in__line">356</span>
+
+    </aside>
+
+        <p class="phpdocumentor-summary">Adopts the current escaping contexts as the saved ones when a render
+finished without updating them, e.g. a subclass overriding render()
+or renderString(). Such a render may have saved the data, so restoring
+the older contexts could apply them to the newer values.</p>
+
+    <code class="phpdocumentor-code phpdocumentor-signature ">
+    <span class="phpdocumentor-signature__visibility">private</span>
+                    <span class="phpdocumentor-signature__name">synchronizeSavedDataContexts</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">void</span></code>
+
+    <div class="phpdocumentor-label-line">
+        </div>
+    
+    
+    
+    
+
+        
+    
+    
 </article>
             </section>
 
@@ -3848,9 +4185,13 @@ literals, arithmetic, comparison and logical operators, and grouping parentheses
                                                     <li class=""><a href="classes/CodeIgniter-View-View.html#property_viewPath">$viewPath</a></li>
                                                     <li class=""><a href="classes/CodeIgniter-View-View.html#property_viewsCount">$viewsCount</a></li>
                                                     <li class=""><a href="classes/CodeIgniter-View-Parser.html#property_conditionalSources">$conditionalSources</a></li>
+                                                    <li class=""><a href="classes/CodeIgniter-View-Parser.html#property_dataContextValues">$dataContextValues</a></li>
+                                                    <li class=""><a href="classes/CodeIgniter-View-Parser.html#property_renderDataContexts">$renderDataContexts</a></li>
                                                     <li class=""><a href="classes/CodeIgniter-View-Parser.html#property_replacementTokenPrefix">$replacementTokenPrefix</a></li>
                                                     <li class=""><a href="classes/CodeIgniter-View-Parser.html#property_replacementTokens">$replacementTokens</a></li>
                                                     <li class=""><a href="classes/CodeIgniter-View-Parser.html#property_restrictConditionals">$restrictConditionals</a></li>
+                                                    <li class=""><a href="classes/CodeIgniter-View-Parser.html#property_savedDataContexts">$savedDataContexts</a></li>
+                                                    <li class=""><a href="classes/CodeIgniter-View-Parser.html#property_savedDataContextValues">$savedDataContextValues</a></li>
                                             </ul>
                 </li>
             
@@ -3870,12 +4211,12 @@ literals, arithmetic, comparison and logical operators, and grouping parentheses
                                             <li class=""><a href="classes/CodeIgniter-View-Parser.html#method_render">render()</a></li>
                                             <li class=""><a href="classes/CodeIgniter-View-View.html#method_renderSection">renderSection()</a></li>
                                             <li class=""><a href="classes/CodeIgniter-View-Parser.html#method_renderString">renderString()</a></li>
-                                            <li class=""><a href="classes/CodeIgniter-View-View.html#method_resetData">resetData()</a></li>
+                                            <li class=""><a href="classes/CodeIgniter-View-Parser.html#method_resetData">resetData()</a></li>
                                             <li class=""><a href="classes/CodeIgniter-View-View.html#method_section">section()</a></li>
                                             <li class=""><a href="classes/CodeIgniter-View-Parser.html#method_setConditionalDelimiters">setConditionalDelimiters()</a></li>
                                             <li class=""><a href="classes/CodeIgniter-View-Parser.html#method_setData">setData()</a></li>
                                             <li class=""><a href="classes/CodeIgniter-View-Parser.html#method_setDelimiters">setDelimiters()</a></li>
-                                            <li class=""><a href="classes/CodeIgniter-View-View.html#method_setVar">setVar()</a></li>
+                                            <li class=""><a href="classes/CodeIgniter-View-Parser.html#method_setVar">setVar()</a></li>
                                             <li class=""><a href="classes/CodeIgniter-View-Parser.html#method_shouldAddEscaping">shouldAddEscaping()</a></li>
                                             <li class=""><a href="classes/CodeIgniter-View-Parser.html#method_applyFilters">applyFilters()</a></li>
                                             <li class=""><a href="classes/CodeIgniter-View-ViewDecoratorTrait.html#method_decorateOutput">decorateOutput()</a></li>
@@ -3891,9 +4232,12 @@ literals, arithmetic, comparison and logical operators, and grouping parentheses
                                             <li class=""><a href="classes/CodeIgniter-View-Parser.html#method_prepareReplacement">prepareReplacement()</a></li>
                                             <li class=""><a href="classes/CodeIgniter-View-View.html#method_prepareTemplateData">prepareTemplateData()</a></li>
                                             <li class=""><a href="classes/CodeIgniter-View-Parser.html#method_replaceSingle">replaceSingle()</a></li>
+                                            <li class=""><a href="classes/CodeIgniter-View-Parser.html#method_applicableDataContexts">applicableDataContexts()</a></li>
                                             <li class=""><a href="classes/CodeIgniter-View-Parser.html#method_isRestrictedCondition">isRestrictedCondition()</a></li>
                                             <li class=""><a href="classes/CodeIgniter-View-Parser.html#method_parseTemplate">parseTemplate()</a></li>
                                             <li class=""><a href="classes/CodeIgniter-View-Parser.html#method_protectReplacement">protectReplacement()</a></li>
+                                            <li class=""><a href="classes/CodeIgniter-View-Parser.html#method_restoreSavedDataContexts">restoreSavedDataContexts()</a></li>
+                                            <li class=""><a href="classes/CodeIgniter-View-Parser.html#method_synchronizeSavedDataContexts">synchronizeSavedDataContexts()</a></li>
                                     </ul>
             </li>
                     </ul>
