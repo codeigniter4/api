@@ -554,6 +554,13 @@ matching the strtr() behavior.</dd>
 string or identifier that starts at the given position.</dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -private">
+    <a class="" href="classes/CodeIgniter-Database-Query.html#method_findUnquotedPlaceholders">findUnquotedPlaceholders()</a>
+    <span>
+                                &nbsp;: array&lt;int, array{int, string}&gt;    </span>
+</dt>
+<dd>Finds placeholders outside quoted strings, identifiers and comments.</dd>
+
+            <dt class="phpdocumentor-table-of-contents__entry -method -private">
     <a class="" href="classes/CodeIgniter-Database-Query.html#method_getCharLength">getCharLength()</a>
     <span>
                                 &nbsp;: int    </span>
@@ -1043,7 +1050,7 @@ for when this query was executed.</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="system/Database/Query.php"><a href="files/system-database-query.html"><abbr title="system/Database/Query.php">Query.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">638</span>
+    <span class="phpdocumentor-element-found-in__line">663</span>
 
     </aside>
 
@@ -1082,7 +1089,7 @@ for when this query was executed.</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="system/Database/Query.php"><a href="files/system-database-query.html"><abbr title="system/Database/Query.php">Query.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">584</span>
+    <span class="phpdocumentor-element-found-in__line">609</span>
 
     </aside>
 
@@ -1857,7 +1864,7 @@ use the current time to determine total duration.</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="system/Database/Query.php"><a href="files/system-database-query.html"><abbr title="system/Database/Query.php">Query.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">554</span>
+    <span class="phpdocumentor-element-found-in__line">577</span>
 
     </aside>
 
@@ -1926,7 +1933,7 @@ use the current time to determine total duration.</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="system/Database/Query.php"><a href="files/system-database-query.html"><abbr title="system/Database/Query.php">Query.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">483</span>
+    <span class="phpdocumentor-element-found-in__line">506</span>
 
     </aside>
 
@@ -1990,7 +1997,7 @@ that starts at the given position.</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="system/Database/Query.php"><a href="files/system-database-query.html"><abbr title="system/Database/Query.php">Query.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">417</span>
+    <span class="phpdocumentor-element-found-in__line">440</span>
 
     </aside>
 
@@ -2061,7 +2068,7 @@ matching the strtr() behavior.</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="system/Database/Query.php"><a href="files/system-database-query.html"><abbr title="system/Database/Query.php">Query.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">510</span>
+    <span class="phpdocumentor-element-found-in__line">533</span>
 
     </aside>
 
@@ -2131,6 +2138,69 @@ string or identifier that starts at the given position.</p>
             -private
                                                         "
 >
+    <h4 class="phpdocumentor-element__name" id="method_findUnquotedPlaceholders">
+        findUnquotedPlaceholders()
+        <a href="classes/CodeIgniter-Database-Query.html#method_findUnquotedPlaceholders" class="headerlink"><i class="fas fa-link"></i></a>
+
+    </h4>
+    <aside class="phpdocumentor-element-found-in">
+    <abbr class="phpdocumentor-element-found-in__file" title="system/Database/Query.php"><a href="files/system-database-query.html"><abbr title="system/Database/Query.php">Query.php</abbr></a></abbr>
+    :
+    <span class="phpdocumentor-element-found-in__line">336</span>
+
+    </aside>
+
+        <p class="phpdocumentor-summary">Finds placeholders outside quoted strings, identifiers and comments.</p>
+
+    <code class="phpdocumentor-code phpdocumentor-signature ">
+    <span class="phpdocumentor-signature__visibility">private</span>
+                    <span class="phpdocumentor-signature__name">findUnquotedPlaceholders</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$sql</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$start</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__type">callable(string, int): Array&nbsp;</span><span class="phpdocumentor-signature__argument__name">$findPlaceholder</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">array&lt;int, array{int, string}&gt;</span></code>
+
+    <div class="phpdocumentor-label-line">
+        </div>
+    
+    
+        <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
+    <dl class="phpdocumentor-argument-list">
+                    <dt class="phpdocumentor-argument-list__entry">
+                <span class="phpdocumentor-argument-list__argument__name">$sql</span>
+                : <span class="phpdocumentor-argument-list__argument__type">string</span>
+                            </dt>
+            <dd class="phpdocumentor-argument-list__definition">
+                
+            </dd>
+                    <dt class="phpdocumentor-argument-list__entry">
+                <span class="phpdocumentor-argument-list__argument__name">$start</span>
+                : <span class="phpdocumentor-argument-list__argument__type">string</span>
+                            </dt>
+            <dd class="phpdocumentor-argument-list__definition">
+                
+            </dd>
+                    <dt class="phpdocumentor-argument-list__entry">
+                <span class="phpdocumentor-argument-list__argument__name">$findPlaceholder</span>
+                : <span class="phpdocumentor-argument-list__argument__type">callable(string, int): Array</span>
+                            </dt>
+            <dd class="phpdocumentor-argument-list__definition">
+                
+            </dd>
+            </dl>
+
+    
+
+        
+    
+            <section>
+        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
+        <span class="phpdocumentor-signature__response_type">array&lt;int, array{int, string}&gt;</span>
+            </section>
+
+</article>
+                    <article
+        class="phpdocumentor-element
+            -method
+            -private
+                                                        "
+>
     <h4 class="phpdocumentor-element__name" id="method_getCharLength">
         getCharLength()
         <a href="classes/CodeIgniter-Database-Query.html#method_getCharLength" class="headerlink"><i class="fas fa-link"></i></a>
@@ -2139,7 +2209,7 @@ string or identifier that starts at the given position.</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="system/Database/Query.php"><a href="files/system-database-query.html"><abbr title="system/Database/Query.php">Query.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">474</span>
+    <span class="phpdocumentor-element-found-in__line">497</span>
 
     </aside>
 
@@ -2202,7 +2272,7 @@ string or identifier that starts at the given position.</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="system/Database/Query.php"><a href="files/system-database-query.html"><abbr title="system/Database/Query.php">Query.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">440</span>
+    <span class="phpdocumentor-element-found-in__line">463</span>
 
     </aside>
 
@@ -2364,6 +2434,7 @@ and comments untouched, so that values already rendered into the SQL
                                             <li class=""><a href="classes/CodeIgniter-Database-Query.html#method_findCommentEnd">findCommentEnd()</a></li>
                                             <li class=""><a href="classes/CodeIgniter-Database-Query.html#method_findPlaceholderAt">findPlaceholderAt()</a></li>
                                             <li class=""><a href="classes/CodeIgniter-Database-Query.html#method_findQuotedEnd">findQuotedEnd()</a></li>
+                                            <li class=""><a href="classes/CodeIgniter-Database-Query.html#method_findUnquotedPlaceholders">findUnquotedPlaceholders()</a></li>
                                             <li class=""><a href="classes/CodeIgniter-Database-Query.html#method_getCharLength">getCharLength()</a></li>
                                             <li class=""><a href="classes/CodeIgniter-Database-Query.html#method_getMultibyteCharPattern">getMultibyteCharPattern()</a></li>
                                             <li class=""><a href="classes/CodeIgniter-Database-Query.html#method_replaceNamedPlaceholders">replaceNamedPlaceholders()</a></li>

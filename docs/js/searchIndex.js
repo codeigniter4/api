@@ -10806,6 +10806,11 @@ Search.appendIndex(
             "summary": "Works\u0020like\u0020strtr\u0028\u0029,\u0020but\u0020leaves\u0020quoted\u0020strings,\u0020quoted\u0020identifiers\nand\u0020comments\u0020untouched,\u0020so\u0020that\u0020values\u0020already\u0020rendered\u0020into\u0020the\u0020SQL\n\u0028escaped\u0020values,\u0020compiled\u0020subqueries\u0029\u0020are\u0020never\u0020treated\u0020as\u0020placeholders.",
             "url": "classes/CodeIgniter-Database-Query.html#method_replaceNamedPlaceholders"
         },                {
+            "fqsen": "\\CodeIgniter\\Database\\Query\u003A\u003AfindUnquotedPlaceholders\u0028\u0029",
+            "name": "findUnquotedPlaceholders",
+            "summary": "Finds\u0020placeholders\u0020outside\u0020quoted\u0020strings,\u0020identifiers\u0020and\u0020comments.",
+            "url": "classes/CodeIgniter-Database-Query.html#method_findUnquotedPlaceholders"
+        },                {
             "fqsen": "\\CodeIgniter\\Database\\Query\u003A\u003AfindPlaceholderAt\u0028\u0029",
             "name": "findPlaceholderAt",
             "summary": "Returns\u0020the\u0020longest\u0020placeholder\u0020that\u0020starts\u0020at\u0020the\u0020given\u0020position,\nmatching\u0020the\u0020strtr\u0028\u0029\u0020behavior.",
