@@ -27141,6 +27141,11 @@ Search.appendIndex(
             "summary": "Checks\u0020for\u0020a\u0020valid\u0020date\u0020and\u0020matches\u0020a\u0020given\u0020date\u0020format",
             "url": "classes/CodeIgniter-Validation-FormatRules.html#method_valid_date"
         },                {
+            "fqsen": "\\CodeIgniter\\Validation\\FormatRules\u003A\u003ANUMERIC_DECIMAL_PATTERN",
+            "name": "NUMERIC_DECIMAL_PATTERN",
+            "summary": "Possessive\u0020quantifiers\u0020prevent\u0020backtracking\u0020over\u0020long\u0020invalid\u0020digit\u0020strings.",
+            "url": "classes/CodeIgniter-Validation-FormatRules.html#constant_NUMERIC_DECIMAL_PATTERN"
+        },                {
             "fqsen": "\\CodeIgniter\\Validation\\Rules",
             "name": "Rules",
             "summary": "Validation\u0020Rules.",
