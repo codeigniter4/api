@@ -23851,6 +23851,11 @@ Search.appendIndex(
             "summary": "Writes\u0020the\u0020session\u0020data\u0020to\u0020the\u0020session\u0020storage.",
             "url": "classes/CodeIgniter-Session-Handlers-ArrayHandler.html#method_write"
         },                {
+            "fqsen": "\\CodeIgniter\\Session\\Handlers\\ArrayHandler\u003A\u003AvalidateId\u0028\u0029",
+            "name": "validateId",
+            "summary": "",
+            "url": "classes/CodeIgniter-Session-Handlers-ArrayHandler.html#method_validateId"
+        },                {
             "fqsen": "\\CodeIgniter\\Session\\Handlers\\ArrayHandler\u003A\u003Aclose\u0028\u0029",
             "name": "close",
             "summary": "Closes\u0020the\u0020current\u0020session.",
@@ -23880,6 +23885,16 @@ Search.appendIndex(
             "name": "__construct",
             "summary": "",
             "url": "classes/CodeIgniter-Session-Handlers-BaseHandler.html#method___construct"
+        },                {
+            "fqsen": "\\CodeIgniter\\Session\\Handlers\\BaseHandler\u003A\u003AvalidateId\u0028\u0029",
+            "name": "validateId",
+            "summary": "",
+            "url": "classes/CodeIgniter-Session-Handlers-BaseHandler.html#method_validateId"
+        },                {
+            "fqsen": "\\CodeIgniter\\Session\\Handlers\\BaseHandler\u003A\u003AupdateTimestamp\u0028\u0029",
+            "name": "updateTimestamp",
+            "summary": "",
+            "url": "classes/CodeIgniter-Session-Handlers-BaseHandler.html#method_updateTimestamp"
         },                {
             "fqsen": "\\CodeIgniter\\Session\\Handlers\\BaseHandler\u003A\u003AdestroyCookie\u0028\u0029",
             "name": "destroyCookie",
@@ -24031,6 +24046,11 @@ Search.appendIndex(
             "summary": "Reads\u0020the\u0020session\u0020data\u0020from\u0020the\u0020session\u0020storage,\u0020and\u0020returns\u0020the\u0020results.",
             "url": "classes/CodeIgniter-Session-Handlers-DatabaseHandler.html#method_read"
         },                {
+            "fqsen": "\\CodeIgniter\\Session\\Handlers\\DatabaseHandler\u003A\u003AvalidateId\u0028\u0029",
+            "name": "validateId",
+            "summary": "",
+            "url": "classes/CodeIgniter-Session-Handlers-DatabaseHandler.html#method_validateId"
+        },                {
             "fqsen": "\\CodeIgniter\\Session\\Handlers\\DatabaseHandler\u003A\u003AsetSelect\u0028\u0029",
             "name": "setSelect",
             "summary": "Sets\u0020SELECT\u0020clause.",
@@ -24126,6 +24146,11 @@ Search.appendIndex(
             "summary": "Writes\u0020the\u0020session\u0020data\u0020to\u0020the\u0020session\u0020storage.",
             "url": "classes/CodeIgniter-Session-Handlers-FileHandler.html#method_write"
         },                {
+            "fqsen": "\\CodeIgniter\\Session\\Handlers\\FileHandler\u003A\u003AvalidateId\u0028\u0029",
+            "name": "validateId",
+            "summary": "",
+            "url": "classes/CodeIgniter-Session-Handlers-FileHandler.html#method_validateId"
+        },                {
             "fqsen": "\\CodeIgniter\\Session\\Handlers\\FileHandler\u003A\u003Aclose\u0028\u0029",
             "name": "close",
             "summary": "Closes\u0020the\u0020current\u0020session.",
@@ -24201,6 +24226,11 @@ Search.appendIndex(
             "summary": "Writes\u0020the\u0020session\u0020data\u0020to\u0020the\u0020session\u0020storage.",
             "url": "classes/CodeIgniter-Session-Handlers-MemcachedHandler.html#method_write"
         },                {
+            "fqsen": "\\CodeIgniter\\Session\\Handlers\\MemcachedHandler\u003A\u003AvalidateId\u0028\u0029",
+            "name": "validateId",
+            "summary": "",
+            "url": "classes/CodeIgniter-Session-Handlers-MemcachedHandler.html#method_validateId"
+        },                {
             "fqsen": "\\CodeIgniter\\Session\\Handlers\\MemcachedHandler\u003A\u003Aclose\u0028\u0029",
             "name": "close",
             "summary": "Closes\u0020the\u0020current\u0020session.",
@@ -24275,6 +24305,11 @@ Search.appendIndex(
             "name": "write",
             "summary": "Writes\u0020the\u0020session\u0020data\u0020to\u0020the\u0020session\u0020storage.",
             "url": "classes/CodeIgniter-Session-Handlers-RedisHandler.html#method_write"
+        },                {
+            "fqsen": "\\CodeIgniter\\Session\\Handlers\\RedisHandler\u003A\u003AvalidateId\u0028\u0029",
+            "name": "validateId",
+            "summary": "",
+            "url": "classes/CodeIgniter-Session-Handlers-RedisHandler.html#method_validateId"
         },                {
             "fqsen": "\\CodeIgniter\\Session\\Handlers\\RedisHandler\u003A\u003Aclose\u0028\u0029",
             "name": "close",
