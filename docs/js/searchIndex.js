@@ -19321,6 +19321,11 @@ Search.appendIndex(
             "summary": "Will\u0020parse\u0020the\u0020REQUEST_URI\u0020and\u0020automatically\u0020detect\u0020the\u0020URI\u0020from\u0020it,\nfixing\u0020the\u0020query\u0020string\u0020if\u0020necessary.",
             "url": "classes/CodeIgniter-HTTP-SiteURIFactory.html#method_parseRequestURI"
         },                {
+            "fqsen": "\\CodeIgniter\\HTTP\\SiteURIFactory\u003A\u003AparsePathInfo\u0028\u0029",
+            "name": "parsePathInfo",
+            "summary": "PATH_INFO\u0020is\u0020already\u0020URL\u002Ddecoded\u0020by\u0020the\u0020web\u0020server.\u0020Preserve\u0020any\u0020literal\npercent\u0020signs\u0020so\u0020URI\u0020normalization\u0020does\u0020not\u0020decode\u0020them\u0020again.",
+            "url": "classes/CodeIgniter-HTTP-SiteURIFactory.html#method_parsePathInfo"
+        },                {
             "fqsen": "\\CodeIgniter\\HTTP\\SiteURIFactory\u003A\u003AparseQueryString\u0028\u0029",
             "name": "parseQueryString",
             "summary": "Will\u0020parse\u0020QUERY_STRING\u0020and\u0020automatically\u0020detect\u0020the\u0020URI\u0020from\u0020it.",
