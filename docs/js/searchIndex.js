@@ -27716,6 +27716,21 @@ Search.appendIndex(
             "summary": "Split\u0020rules\u0020string\u0020by\u0020pipe\u0020operator.",
             "url": "classes/CodeIgniter-Validation-Validation.html#method_splitRules"
         },                {
+            "fqsen": "\\CodeIgniter\\Validation\\Validation\u003A\u003AcollectExistingPaths\u0028\u0029",
+            "name": "collectExistingPaths",
+            "summary": "",
+            "url": "classes/CodeIgniter-Validation-Validation.html#method_collectExistingPaths"
+        },                {
+            "fqsen": "\\CodeIgniter\\Validation\\Validation\u003A\u003AcollectExistingPathValues\u0028\u0029",
+            "name": "collectExistingPathValues",
+            "summary": "",
+            "url": "classes/CodeIgniter-Validation-Validation.html#method_collectExistingPathValues"
+        },                {
+            "fqsen": "\\CodeIgniter\\Validation\\Validation\u003A\u003AescapePathSegment\u0028\u0029",
+            "name": "escapePathSegment",
+            "summary": "",
+            "url": "classes/CodeIgniter-Validation-Validation.html#method_escapePathSegment"
+        },                {
             "fqsen": "\\CodeIgniter\\Validation\\Validation\u003A\u003AwalkForAllPossiblePaths\u0028\u0029",
             "name": "walkForAllPossiblePaths",
             "summary": "Entry\u0020point\u003A\u0020allocates\u0020a\u0020single\u0020accumulator\u0020and\u0020delegates\u0020to\u0020the\nrecursive\u0020collector,\u0020so\u0020no\u0020intermediate\u0020arrays\u0020are\u0020built\u0020or\u0020unpacked.",
