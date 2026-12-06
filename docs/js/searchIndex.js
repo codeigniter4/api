@@ -22956,6 +22956,16 @@ Search.appendIndex(
             "summary": "Get\u0020all\u0020controllers\u0020in\u0020Route\u0020Handlers",
             "url": "classes/CodeIgniter-Router-RouteCollection.html#method_getRegisteredControllers"
         },                {
+            "fqsen": "\\CodeIgniter\\Router\\RouteCollection\u003A\u003AgetDefinedControllers\u0028\u0029",
+            "name": "getDefinedControllers",
+            "summary": "",
+            "url": "classes/CodeIgniter-Router-RouteCollection.html#method_getDefinedControllers"
+        },                {
+            "fqsen": "\\CodeIgniter\\Router\\RouteCollection\u003A\u003AcollectEnvironmentCallbacks\u0028\u0029",
+            "name": "collectEnvironmentCallbacks",
+            "summary": "Runs\u0020the\u0020callbacks\u0020for\u0020other\u0020environments\u0020to\u0020track\u0020their\u0020handlers.",
+            "url": "classes/CodeIgniter-Router-RouteCollection.html#method_collectEnvironmentCallbacks"
+        },                {
             "fqsen": "\\CodeIgniter\\Router\\RouteCollection\u003A\u003AgetControllerName\u0028\u0029",
             "name": "getControllerName",
             "summary": "",
@@ -22970,6 +22980,11 @@ Search.appendIndex(
             "name": "shouldUseSupportedLocalesOnly",
             "summary": "Get\u0020the\u0020flag\u0020that\u0020limit\u0020or\u0020not\u0020the\u0020routes\u0020with\u0020\u007Blocale\u007D\u0020placeholder\u0020to\u0020App\u003A\u003A\u0024supportedLocales",
             "url": "classes/CodeIgniter-Router-RouteCollection.html#method_shouldUseSupportedLocalesOnly"
+        },                {
+            "fqsen": "\\CodeIgniter\\Router\\RouteCollection\u003A\u003AENVIRONMENT_SETTINGS",
+            "name": "ENVIRONMENT_SETTINGS",
+            "summary": "Settings\u0020restored\u0020after\u0020collecting\u0020a\u0020callback\u0020for\u0020another\u0020environment.",
+            "url": "classes/CodeIgniter-Router-RouteCollection.html#constant_ENVIRONMENT_SETTINGS"
         },                {
             "fqsen": "\\CodeIgniter\\Router\\RouteCollection\u003A\u003A\u0024defaultNamespace",
             "name": "defaultNamespace",
@@ -23020,6 +23035,26 @@ Search.appendIndex(
             "name": "routes",
             "summary": "An\u0020array\u0020of\u0020all\u0020routes\u0020and\u0020their\u0020mappings.",
             "url": "classes/CodeIgniter-Router-RouteCollection.html#property_routes"
+        },                {
+            "fqsen": "\\CodeIgniter\\Router\\RouteCollection\u003A\u003A\u0024definedHandlers",
+            "name": "definedHandlers",
+            "summary": "Handlers\u0020of\u0020all\u0020defined\u0020routes,\u0020including\u0020routes\u0020discarded\u0020by\u0020hostname\nor\u0020subdomain\u0020restrictions\u0020and\u0020routes\u0020that\u0020were\u0020not\u0020added\u0020because\u0020the\nroute\u0020already\u0020existed.\u0020Used\u0020to\u0020protect\u0020their\u0020controllers\u0020from\nAuto\u0020Routing\u0020\u0028Improved\u0029.",
+            "url": "classes/CodeIgniter-Router-RouteCollection.html#property_definedHandlers"
+        },                {
+            "fqsen": "\\CodeIgniter\\Router\\RouteCollection\u003A\u003A\u0024definedControllers",
+            "name": "definedControllers",
+            "summary": "Controllers\u0020resolved\u0020from\u0020\u0024definedHandlers.",
+            "url": "classes/CodeIgniter-Router-RouteCollection.html#property_definedControllers"
+        },                {
+            "fqsen": "\\CodeIgniter\\Router\\RouteCollection\u003A\u003A\u0024environmentCallbacks",
+            "name": "environmentCallbacks",
+            "summary": "Callbacks\u0020for\u0020other\u0020environments,\u0020with\u0020their\u0020declaration\u0020context\n\u0028group,\u0020current\u0020options,\u0020default\u0020namespace\u0029.",
+            "url": "classes/CodeIgniter-Router-RouteCollection.html#property_environmentCallbacks"
+        },                {
+            "fqsen": "\\CodeIgniter\\Router\\RouteCollection\u003A\u003A\u0024collectingEnvironment",
+            "name": "collectingEnvironment",
+            "summary": "Whether\u0020a\u0020callback\u0020for\u0020another\u0020environment\u0020is\u0020being\u0020collected.",
+            "url": "classes/CodeIgniter-Router-RouteCollection.html#property_collectingEnvironment"
         },                {
             "fqsen": "\\CodeIgniter\\Router\\RouteCollection\u003A\u003A\u0024routesNames",
             "name": "routesNames",
