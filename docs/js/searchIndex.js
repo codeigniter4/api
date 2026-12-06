@@ -18298,7 +18298,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\CodeIgniter\\HTTP\\OutgoingRequest\u003A\u003AgetMethod\u0028\u0029",
             "name": "getMethod",
-            "summary": "Retrieves\u0020the\u0020HTTP\u0020method\u0020of\u0020the\u0020request.",
+            "summary": "Retrieves\u0020the\u0020HTTP\u0020method\u0020of\u0020the\u0020request\u0020without\u0020changing\u0020its\u0020case.",
             "url": "classes/CodeIgniter-HTTP-OutgoingRequest.html#method_getMethod"
         },                {
             "fqsen": "\\CodeIgniter\\HTTP\\OutgoingRequest\u003A\u003AsetMethod\u0028\u0029",
