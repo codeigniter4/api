@@ -17653,7 +17653,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\CodeIgniter\\HTTP\\Header",
             "name": "Header",
-            "summary": "Class\u0020Header",
+            "summary": "Represents\u0020a\u0020single\u0020HTTP\u0020header.",
             "url": "classes/CodeIgniter-HTTP-Header.html"
         },                {
             "fqsen": "\\CodeIgniter\\HTTP\\Header\u003A\u003A__construct\u0028\u0029",
