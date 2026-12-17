@@ -3393,12 +3393,12 @@ Search.appendIndex(
         },                {
             "fqsen": "\\CodeIgniter\\Commands\\Database\\ShowTableInfo\u003A\u003AshowDataOfTable\u0028\u0029",
             "name": "showDataOfTable",
-            "summary": "Show\u0020Data\u0020of\u0020Table",
+            "summary": "",
             "url": "classes/CodeIgniter-Commands-Database-ShowTableInfo.html#method_showDataOfTable"
         },                {
             "fqsen": "\\CodeIgniter\\Commands\\Database\\ShowTableInfo\u003A\u003AshowAllTables\u0028\u0029",
             "name": "showAllTables",
-            "summary": "Show\u0020All\u0020Tables",
+            "summary": "",
             "url": "classes/CodeIgniter-Commands-Database-ShowTableInfo.html#method_showAllTables"
         },                {
             "fqsen": "\\CodeIgniter\\Commands\\Database\\ShowTableInfo\u003A\u003AmakeTbodyForShowAllTables\u0028\u0029",
