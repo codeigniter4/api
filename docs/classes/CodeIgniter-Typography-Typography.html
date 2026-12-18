@@ -360,14 +360,17 @@
     <span>
                                 &nbsp;: string    </span>
 </dt>
-<dd>Auto Typography</dd>
+<dd>This function converts text, making it typographically correct:
+    - Converts double spaces into paragraphs.</dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
     <a class="" href="classes/CodeIgniter-Typography-Typography.html#method_formatCharacters">formatCharacters()</a>
     <span>
                                 &nbsp;: string    </span>
 </dt>
-<dd>Format Characters</dd>
+<dd>This function mainly converts double and single quotes
+to curly entities, but it also converts em-dashes,
+double spaces, and ampersands</dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
     <a class="" href="classes/CodeIgniter-Typography-Typography.html#method_nl2brExceptPre">nl2brExceptPre()</a>
@@ -381,14 +384,17 @@
     <span>
                                 &nbsp;: string    </span>
 </dt>
-<dd>Format Newlines</dd>
+<dd>Converts newline characters into either &lt;p&gt; tags or &lt;br&gt;</dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -protected">
     <a class="" href="classes/CodeIgniter-Typography-Typography.html#method_protectCharacters">protectCharacters()</a>
     <span>
                                 &nbsp;: string    </span>
 </dt>
-<dd>Protect Characters</dd>
+<dd>Protects special characters from being formatted later
+We don&#039;t want quotes converted within tags so we&#039;ll temporarily convert them to {@DQ} and {@SQ}
+and we don&#039;t want double dashes converted to emdash entities, so they are marked with {@DD}
+likewise double spaces are converted to {@NBS} to prevent entity conversion</dd>
 
     </dl>
 
@@ -653,11 +659,12 @@
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="system/Typography/Typography.php"><a href="files/system-typography-typography.html"><abbr title="system/Typography/Typography.php">Typography.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">78</span>
+    <span class="phpdocumentor-element-found-in__line">76</span>
 
     </aside>
 
-        <p class="phpdocumentor-summary">Auto Typography</p>
+        <p class="phpdocumentor-summary">This function converts text, making it typographically correct:
+    - Converts double spaces into paragraphs.</p>
 
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">public</span>
@@ -666,13 +673,14 @@
     <div class="phpdocumentor-label-line">
         </div>
     
-        <section class="phpdocumentor-description"><p>This function converts text, making it typographically correct:</p>
+        <section class="phpdocumentor-description"><ul>
+<li>Converts single line breaks into <br> tags
 <ul>
-<li>Converts double spaces into paragraphs.</li>
-<li>Converts single line breaks into <br> tags</li>
 <li>Converts single and double quotes into correctly facing curly quote entities.</li>
 <li>Converts three dots into ellipsis.</li>
 <li>Converts double dashes into em-dashes.</li>
+</ul>
+</li>
 <li>Converts two spaces into entities</li>
 </ul>
 </section>
@@ -721,11 +729,13 @@
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="system/Typography/Typography.php"><a href="files/system-typography-typography.html"><abbr title="system/Typography/Typography.php">Typography.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">233</span>
+    <span class="phpdocumentor-element-found-in__line">229</span>
 
     </aside>
 
-        <p class="phpdocumentor-summary">Format Characters</p>
+        <p class="phpdocumentor-summary">This function mainly converts double and single quotes
+to curly entities, but it also converts em-dashes,
+double spaces, and ampersands</p>
 
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">public</span>
@@ -734,11 +744,7 @@
     <div class="phpdocumentor-label-line">
         </div>
     
-        <section class="phpdocumentor-description"><p>This function mainly converts double and single quotes
-to curly entities, but it also converts em-dashes,
-double spaces, and ampersands</p>
-</section>
-
+    
         <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
     <dl class="phpdocumentor-argument-list">
                     <dt class="phpdocumentor-argument-list__entry">
@@ -774,7 +780,7 @@ double spaces, and ampersands</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="system/Typography/Typography.php"><a href="files/system-typography-typography.html"><abbr title="system/Typography/Typography.php">Typography.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">326</span>
+    <span class="phpdocumentor-element-found-in__line">318</span>
 
     </aside>
 
@@ -823,11 +829,11 @@ double spaces, and ampersands</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="system/Typography/Typography.php"><a href="files/system-typography-typography.html"><abbr title="system/Typography/Typography.php">Typography.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">282</span>
+    <span class="phpdocumentor-element-found-in__line">276</span>
 
     </aside>
 
-        <p class="phpdocumentor-summary">Format Newlines</p>
+        <p class="phpdocumentor-summary">Converts newline characters into either &lt;p&gt; tags or &lt;br&gt;</p>
 
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">protected</span>
@@ -836,9 +842,7 @@ double spaces, and ampersands</p>
     <div class="phpdocumentor-label-line">
         </div>
     
-        <section class="phpdocumentor-description"><p>Converts newline characters into either <p> tags or <br></p>
-</section>
-
+    
         <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
     <dl class="phpdocumentor-argument-list">
                     <dt class="phpdocumentor-argument-list__entry">
@@ -874,11 +878,14 @@ double spaces, and ampersands</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="system/Typography/Typography.php"><a href="files/system-typography-typography.html"><abbr title="system/Typography/Typography.php">Typography.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">318</span>
+    <span class="phpdocumentor-element-found-in__line">310</span>
 
     </aside>
 
-        <p class="phpdocumentor-summary">Protect Characters</p>
+        <p class="phpdocumentor-summary">Protects special characters from being formatted later
+We don&#039;t want quotes converted within tags so we&#039;ll temporarily convert them to {@DQ} and {@SQ}
+and we don&#039;t want double dashes converted to emdash entities, so they are marked with {@DD}
+likewise double spaces are converted to {@NBS} to prevent entity conversion</p>
 
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">protected</span>
@@ -887,12 +894,7 @@ double spaces, and ampersands</p>
     <div class="phpdocumentor-label-line">
         </div>
     
-        <section class="phpdocumentor-description"><p>Protects special characters from being formatted later
-We don't want quotes converted within tags so we'll temporarily convert them to  and
-and we don't want double dashes converted to emdash entities, so they are marked with
-likewise double spaces are converted to  to prevent entity conversion</p>
-</section>
-
+    
         <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
     <dl class="phpdocumentor-argument-list">
                     <dt class="phpdocumentor-argument-list__entry">

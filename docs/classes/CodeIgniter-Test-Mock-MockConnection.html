@@ -698,14 +698,14 @@ in CodeIgniter, in a platform independent manner.</dd>
     <span>
                                 &nbsp;: array&lt;int, string&gt;|string    </span>
 </dt>
-<dd>Escape LIKE String</dd>
+<dd>Calls the individual driver for platform
+specific escaping for LIKE conditions</dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
     <a class="" href="classes/CodeIgniter-Database-BaseConnection.html#method_escapeString">escapeString()</a>
     <span>
                                 &nbsp;: array&lt;int, string&gt;|string    </span>
 </dt>
-<dd>Escape String</dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
     <a class="" href="classes/CodeIgniter-Database-BaseConnection.html#method_fieldExists">fieldExists()</a>
@@ -815,7 +815,6 @@ seconds with microseconds.</dd>
     <span>
                                 &nbsp;: int|string    </span>
 </dt>
-<dd>Insert ID</dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
     <a class="" href="classes/CodeIgniter-Database-BaseConnection.html#method_isWriteType">isWriteType()</a>
@@ -882,7 +881,8 @@ actually executed, but they are still generated, timed, etc.</dd>
     <span>
                                 &nbsp;: ($item is array ? array<array-key,mixed> : string)    </span>
 </dt>
-<dd>Protect Identifiers</dd>
+<dd>This function is used extensively by the Query Builder class, and by
+a couple functions in this class.</dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
     <a class="" href="classes/CodeIgniter-Test-Mock-MockConnection.html#method_query">query()</a>
@@ -2802,7 +2802,7 @@ on this connection.</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="system/Database/BaseConnection.php"><a href="files/system-database-baseconnection.html"><abbr title="system/Database/BaseConnection.php">BaseConnection.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">2087</span>
+    <span class="phpdocumentor-element-found-in__line">2079</span>
 
     </aside>
 
@@ -2847,7 +2847,7 @@ on this connection.</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="system/Database/BaseConnection.php"><a href="files/system-database-baseconnection.html"><abbr title="system/Database/BaseConnection.php">BaseConnection.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">2099</span>
+    <span class="phpdocumentor-element-found-in__line">2091</span>
 
     </aside>
 
@@ -2984,7 +2984,7 @@ on this connection.</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="system/Database/BaseConnection.php"><a href="files/system-database-baseconnection.html"><abbr title="system/Database/BaseConnection.php">BaseConnection.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">1675</span>
+    <span class="phpdocumentor-element-found-in__line">1669</span>
 
     </aside>
 
@@ -3135,7 +3135,7 @@ in CodeIgniter, in a platform independent manner.</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="system/Database/BaseConnection.php"><a href="files/system-database-baseconnection.html"><abbr title="system/Database/BaseConnection.php">BaseConnection.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">1923</span>
+    <span class="phpdocumentor-element-found-in__line">1917</span>
 
     </aside>
 
@@ -3174,7 +3174,7 @@ in CodeIgniter, in a platform independent manner.</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="system/Database/BaseConnection.php"><a href="files/system-database-baseconnection.html"><abbr title="system/Database/BaseConnection.php">BaseConnection.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">1940</span>
+    <span class="phpdocumentor-element-found-in__line">1934</span>
 
     </aside>
 
@@ -3252,7 +3252,7 @@ in CodeIgniter, in a platform independent manner.</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="system/Database/BaseConnection.php"><a href="files/system-database-baseconnection.html"><abbr title="system/Database/BaseConnection.php">BaseConnection.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">1569</span>
+    <span class="phpdocumentor-element-found-in__line">1567</span>
 
     </aside>
 
@@ -3304,7 +3304,7 @@ Sets boolean and null types</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="system/Database/BaseConnection.php"><a href="files/system-database-baseconnection.html"><abbr title="system/Database/BaseConnection.php">BaseConnection.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">1446</span>
+    <span class="phpdocumentor-element-found-in__line">1444</span>
 
     </aside>
 
@@ -3355,7 +3355,7 @@ Sets boolean and null types</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="system/Database/BaseConnection.php"><a href="files/system-database-baseconnection.html"><abbr title="system/Database/BaseConnection.php">BaseConnection.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">1485</span>
+    <span class="phpdocumentor-element-found-in__line">1483</span>
 
     </aside>
 
@@ -3406,11 +3406,12 @@ Sets boolean and null types</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="system/Database/BaseConnection.php"><a href="files/system-database-baseconnection.html"><abbr title="system/Database/BaseConnection.php">BaseConnection.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">1652</span>
+    <span class="phpdocumentor-element-found-in__line">1646</span>
 
     </aside>
 
-        <p class="phpdocumentor-summary">Escape LIKE String</p>
+        <p class="phpdocumentor-summary">Calls the individual driver for platform
+specific escaping for LIKE conditions</p>
 
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">public</span>
@@ -3419,10 +3420,7 @@ Sets boolean and null types</p>
     <div class="phpdocumentor-label-line">
         </div>
     
-        <section class="phpdocumentor-description"><p>Calls the individual driver for platform
-specific escaping for LIKE conditions</p>
-</section>
-
+    
         <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
     <dl class="phpdocumentor-argument-list">
                     <dt class="phpdocumentor-argument-list__entry">
@@ -3458,12 +3456,11 @@ specific escaping for LIKE conditions</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="system/Database/BaseConnection.php"><a href="files/system-database-baseconnection.html"><abbr title="system/Database/BaseConnection.php">BaseConnection.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">1602</span>
+    <span class="phpdocumentor-element-found-in__line">1598</span>
 
     </aside>
 
-        <p class="phpdocumentor-summary">Escape String</p>
-
+    
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">public</span>
                     <span class="phpdocumentor-signature__name">escapeString</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__type">array&lt;int, string|<abbr title="\Stringable">Stringable</abbr>&gt;|string|<abbr title="\Stringable">Stringable</abbr>&nbsp;</span><span class="phpdocumentor-signature__argument__name">$str</span></span><span class="phpdocumentor-signature__argument"><span>[</span><span>, </span><span class="phpdocumentor-signature__argument__type">bool&nbsp;</span><span class="phpdocumentor-signature__argument__name">$like</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">false</span><span> ]</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">array&lt;int, string&gt;|string</span></code>
@@ -3518,7 +3515,7 @@ specific escaping for LIKE conditions</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="system/Database/BaseConnection.php"><a href="files/system-database-baseconnection.html"><abbr title="system/Database/BaseConnection.php">BaseConnection.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">1842</span>
+    <span class="phpdocumentor-element-found-in__line">1836</span>
 
     </aside>
 
@@ -3759,7 +3756,7 @@ seconds with microseconds.</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="system/Database/BaseConnection.php"><a href="files/system-database-baseconnection.html"><abbr title="system/Database/BaseConnection.php">BaseConnection.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">1852</span>
+    <span class="phpdocumentor-element-found-in__line">1846</span>
 
     </aside>
 
@@ -3808,7 +3805,7 @@ seconds with microseconds.</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="system/Database/BaseConnection.php"><a href="files/system-database-baseconnection.html"><abbr title="system/Database/BaseConnection.php">BaseConnection.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">1795</span>
+    <span class="phpdocumentor-element-found-in__line">1789</span>
 
     </aside>
 
@@ -3871,7 +3868,7 @@ seconds with microseconds.</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="system/Database/BaseConnection.php"><a href="files/system-database-baseconnection.html"><abbr title="system/Database/BaseConnection.php">BaseConnection.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">1872</span>
+    <span class="phpdocumentor-element-found-in__line">1866</span>
 
     </aside>
 
@@ -3920,7 +3917,7 @@ seconds with microseconds.</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="system/Database/BaseConnection.php"><a href="files/system-database-baseconnection.html"><abbr title="system/Database/BaseConnection.php">BaseConnection.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">1862</span>
+    <span class="phpdocumentor-element-found-in__line">1856</span>
 
     </aside>
 
@@ -4178,8 +4175,7 @@ seconds with microseconds.</p>
 
     </aside>
 
-        <p class="phpdocumentor-summary">Insert ID</p>
-
+    
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">public</span>
                     <span class="phpdocumentor-signature__name">insertID</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">int|string</span></code>
@@ -4213,7 +4209,7 @@ seconds with microseconds.</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="system/Database/BaseConnection.php"><a href="files/system-database-baseconnection.html"><abbr title="system/Database/BaseConnection.php">BaseConnection.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">1984</span>
+    <span class="phpdocumentor-element-found-in__line">1978</span>
 
     </aside>
 
@@ -4262,7 +4258,7 @@ seconds with microseconds.</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="system/Database/BaseConnection.php"><a href="files/system-database-baseconnection.html"><abbr title="system/Database/BaseConnection.php">BaseConnection.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">1713</span>
+    <span class="phpdocumentor-element-found-in__line">1707</span>
 
     </aside>
 
@@ -4442,7 +4438,7 @@ seconds with microseconds.</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="system/Database/BaseConnection.php"><a href="files/system-database-baseconnection.html"><abbr title="system/Database/BaseConnection.php">BaseConnection.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">1545</span>
+    <span class="phpdocumentor-element-found-in__line">1543</span>
 
     </aside>
 
@@ -4572,7 +4568,7 @@ return $db-&gt;table('users')
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="system/Database/BaseConnection.php"><a href="files/system-database-baseconnection.html"><abbr title="system/Database/BaseConnection.php">BaseConnection.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">1960</span>
+    <span class="phpdocumentor-element-found-in__line">1954</span>
 
     </aside>
 
@@ -4624,11 +4620,12 @@ actually executed, but they are still generated, timed, etc.</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="system/Database/BaseConnection.php"><a href="files/system-database-baseconnection.html"><abbr title="system/Database/BaseConnection.php">BaseConnection.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">1276</span>
+    <span class="phpdocumentor-element-found-in__line">1274</span>
 
     </aside>
 
-        <p class="phpdocumentor-summary">Protect Identifiers</p>
+        <p class="phpdocumentor-summary">This function is used extensively by the Query Builder class, and by
+a couple functions in this class.</p>
 
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">public</span>
@@ -4637,9 +4634,7 @@ actually executed, but they are still generated, timed, etc.</p>
     <div class="phpdocumentor-label-line">
         </div>
     
-        <section class="phpdocumentor-description"><p>This function is used extensively by the Query Builder class, and by
-a couple functions in this class.
-It takes a column or table name (optionally with an alias) and inserts
+        <section class="phpdocumentor-description"><p>It takes a column or table name (optionally with an alias) and inserts
 the table prefix onto it. Some logic is necessary in order to deal with
 column names that include the path. Consider a query like this:</p>
 <p>SELECT hostname.database.table.column AS c FROM hostname.database.table</p>
@@ -4839,7 +4834,7 @@ a length of time exceeding the server&#039;s idle timeout.</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="system/Database/BaseConnection.php"><a href="files/system-database-baseconnection.html"><abbr title="system/Database/BaseConnection.php">BaseConnection.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">1972</span>
+    <span class="phpdocumentor-element-found-in__line">1966</span>
 
     </aside>
 
@@ -5278,7 +5273,7 @@ query string and returns the database-specific result id.</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="system/Database/BaseConnection.php"><a href="files/system-database-baseconnection.html"><abbr title="system/Database/BaseConnection.php">BaseConnection.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">1752</span>
+    <span class="phpdocumentor-element-found-in__line">1746</span>
 
     </aside>
 
@@ -5768,7 +5763,7 @@ meaning a failure of one group will not affect any others</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="system/Database/BaseConnection.php"><a href="files/system-database-baseconnection.html"><abbr title="system/Database/BaseConnection.php">BaseConnection.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">2061</span>
+    <span class="phpdocumentor-element-found-in__line">2053</span>
 
     </aside>
 
@@ -5831,7 +5826,7 @@ meaning a failure of one group will not affect any others</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="system/Database/BaseConnection.php"><a href="files/system-database-baseconnection.html"><abbr title="system/Database/BaseConnection.php">BaseConnection.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">2077</span>
+    <span class="phpdocumentor-element-found-in__line">2069</span>
 
     </aside>
 
@@ -5894,7 +5889,7 @@ meaning a failure of one group will not affect any others</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="system/Database/BaseConnection.php"><a href="files/system-database-baseconnection.html"><abbr title="system/Database/BaseConnection.php">BaseConnection.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">1662</span>
+    <span class="phpdocumentor-element-found-in__line">1656</span>
 
     </aside>
 
@@ -6442,7 +6437,7 @@ server, must override this.</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="system/Database/BaseConnection.php"><a href="files/system-database-baseconnection.html"><abbr title="system/Database/BaseConnection.php">BaseConnection.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">1893</span>
+    <span class="phpdocumentor-element-found-in__line">1887</span>
 
     </aside>
 
@@ -6491,7 +6486,7 @@ server, must override this.</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="system/Database/BaseConnection.php"><a href="files/system-database-baseconnection.html"><abbr title="system/Database/BaseConnection.php">BaseConnection.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">1697</span>
+    <span class="phpdocumentor-element-found-in__line">1691</span>
 
     </aside>
 
