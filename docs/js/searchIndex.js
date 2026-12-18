@@ -2438,7 +2438,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\CodeIgniter\\CLI\\Commands\u003A\u003A__construct\u0028\u0029",
             "name": "__construct",
-            "summary": "Constructor",
+            "summary": "",
             "url": "classes/CodeIgniter-CLI-Commands.html#method___construct"
         },                {
             "fqsen": "\\CodeIgniter\\CLI\\Commands\u003A\u003Arun\u0028\u0029",
@@ -2478,7 +2478,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\CodeIgniter\\CLI\\Console",
             "name": "Console",
-            "summary": "Console",
+            "summary": "",
             "url": "classes/CodeIgniter-CLI-Console.html"
         },                {
             "fqsen": "\\CodeIgniter\\CLI\\Console\u003A\u003Arun\u0028\u0029",
@@ -2798,7 +2798,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\CodeIgniter\\CodeIgniter\u003A\u003A__construct\u0028\u0029",
             "name": "__construct",
-            "summary": "Constructor.",
+            "summary": "",
             "url": "classes/CodeIgniter-CodeIgniter.html#method___construct"
         },                {
             "fqsen": "\\CodeIgniter\\CodeIgniter\u003A\u003Ainitialize\u0028\u0029",
@@ -5498,7 +5498,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\CodeIgniter\\Config\\AutoloadConfig\u003A\u003A__construct\u0028\u0029",
             "name": "__construct",
-            "summary": "Constructor.",
+            "summary": "Merge\u0020the\u0020built\u002Din\u0020and\u0020developer\u002Dconfigured\u0020psr4\u0020and\u0020classmap,\nwith\u0020preference\u0020to\u0020the\u0020developer\u0020ones.",
             "url": "classes/CodeIgniter-Config-AutoloadConfig.html#method___construct"
         },                {
             "fqsen": "\\CodeIgniter\\Config\\AutoloadConfig\u003A\u003A\u0024psr4",
@@ -5533,7 +5533,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\CodeIgniter\\Config\\BaseConfig",
             "name": "BaseConfig",
-            "summary": "Class\u0020BaseConfig",
+            "summary": "Not\u0020intended\u0020to\u0020be\u0020used\u0020on\u0020its\u0020own,\u0020this\u0020class\u0020will\u0020attempt\u0020to\nautomatically\u0020populate\u0020the\u0020child\u0020class\u0027\u0020properties\u0020with\u0020values\nfrom\u0020the\u0020environment.",
             "url": "classes/CodeIgniter-Config-BaseConfig.html"
         },                {
             "fqsen": "\\CodeIgniter\\Config\\BaseConfig\u003A\u003A__set_state\u0028\u0029",
@@ -6228,7 +6228,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\CodeIgniter\\Controller\u003A\u003AinitController\u0028\u0029",
             "name": "initController",
-            "summary": "Constructor.",
+            "summary": "",
             "url": "classes/CodeIgniter-Controller.html#method_initController"
         },                {
             "fqsen": "\\CodeIgniter\\Controller\u003A\u003A\u0024forceHTTPS",
@@ -6898,12 +6898,12 @@ Search.appendIndex(
         },                {
             "fqsen": "\\CodeIgniter\\Database\\BaseBuilder",
             "name": "BaseBuilder",
-            "summary": "Class\u0020BaseBuilder",
+            "summary": "Provides\u0020the\u0020core\u0020Query\u0020Builder\u0020methods.",
             "url": "classes/CodeIgniter-Database-BaseBuilder.html"
         },                {
             "fqsen": "\\CodeIgniter\\Database\\BaseBuilder\u003A\u003A__construct\u0028\u0029",
             "name": "__construct",
-            "summary": "Constructor",
+            "summary": "",
             "url": "classes/CodeIgniter-Database-BaseBuilder.html#method___construct"
         },                {
             "fqsen": "\\CodeIgniter\\Database\\BaseBuilder\u003A\u003A\u0024db",
@@ -8603,7 +8603,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\CodeIgniter\\Database\\Config",
             "name": "Config",
-            "summary": "Class\u0020BaseConfig",
+            "summary": "Not\u0020intended\u0020to\u0020be\u0020used\u0020on\u0020its\u0020own,\u0020this\u0020class\u0020will\u0020attempt\u0020to\nautomatically\u0020populate\u0020the\u0020child\u0020class\u0027\u0020properties\u0020with\u0020values\nfrom\u0020the\u0020environment.",
             "url": "classes/CodeIgniter-Database-Config.html"
         },                {
             "fqsen": "\\CodeIgniter\\Database\\Config\u003A\u003Aconnect\u0028\u0029",
@@ -8853,7 +8853,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\CodeIgniter\\Database\\Forge\u003A\u003A__construct\u0028\u0029",
             "name": "__construct",
-            "summary": "Constructor.",
+            "summary": "",
             "url": "classes/CodeIgniter-Database-Forge.html#method___construct"
         },                {
             "fqsen": "\\CodeIgniter\\Database\\Forge\u003A\u003AgetConnection\u0028\u0029",
@@ -9143,7 +9143,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\CodeIgniter\\Database\\Migration",
             "name": "Migration",
-            "summary": "Class\u0020Migration",
+            "summary": "",
             "url": "classes/CodeIgniter-Database-Migration.html"
         },                {
             "fqsen": "\\CodeIgniter\\Database\\Migration\u003A\u003A__construct\u0028\u0029",
@@ -9183,7 +9183,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\CodeIgniter\\Database\\MigrationRunner",
             "name": "MigrationRunner",
-            "summary": "Class\u0020MigrationRunner",
+            "summary": "",
             "url": "classes/CodeIgniter-Database-MigrationRunner.html"
         },                {
             "fqsen": "\\CodeIgniter\\Database\\MigrationRunner\u003A\u003A__construct\u0028\u0029",
@@ -11073,12 +11073,12 @@ Search.appendIndex(
         },                {
             "fqsen": "\\CodeIgniter\\Database\\Seeder",
             "name": "Seeder",
-            "summary": "Class\u0020Seeder",
+            "summary": "",
             "url": "classes/CodeIgniter-Database-Seeder.html"
         },                {
             "fqsen": "\\CodeIgniter\\Database\\Seeder\u003A\u003A__construct\u0028\u0029",
             "name": "__construct",
-            "summary": "Seeder\u0020constructor.",
+            "summary": "",
             "url": "classes/CodeIgniter-Database-Seeder.html#method___construct"
         },                {
             "fqsen": "\\CodeIgniter\\Database\\Seeder\u003A\u003A\u0024faker",
@@ -11333,7 +11333,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\CodeIgniter\\Database\\SQLite3\\Forge\u003A\u003A__construct\u0028\u0029",
             "name": "__construct",
-            "summary": "Constructor.",
+            "summary": "",
             "url": "classes/CodeIgniter-Database-SQLite3-Forge.html#method___construct"
         },                {
             "fqsen": "\\CodeIgniter\\Database\\SQLite3\\Forge\u003A\u003AcreateDatabase\u0028\u0029",
@@ -11483,7 +11483,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\CodeIgniter\\Database\\SQLite3\\Table\u003A\u003A__construct\u0028\u0029",
             "name": "__construct",
-            "summary": "Table\u0020constructor.",
+            "summary": "",
             "url": "classes/CodeIgniter-Database-SQLite3-Table.html#method___construct"
         },                {
             "fqsen": "\\CodeIgniter\\Database\\SQLite3\\Table\u003A\u003AfromTable\u0028\u0029",
@@ -11908,7 +11908,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\CodeIgniter\\Database\\SQLSRV\\Forge\u003A\u003A__construct\u0028\u0029",
             "name": "__construct",
-            "summary": "Constructor.",
+            "summary": "",
             "url": "classes/CodeIgniter-Database-SQLSRV-Forge.html#method___construct"
         },                {
             "fqsen": "\\CodeIgniter\\Database\\SQLSRV\\Forge\u003A\u003AcreateDatabase\u0028\u0029",
@@ -12728,7 +12728,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\CodeIgniter\\Debug\\Timer",
             "name": "Timer",
-            "summary": "Class\u0020Timer",
+            "summary": "Provides\u0020a\u0020simple\u0020way\u0020to\u0020measure\u0020the\u0020amount\u0020of\u0020time\nthat\u0020elapses\u0020between\u0020two\u0020points.",
             "url": "classes/CodeIgniter-Debug-Timer.html"
         },                {
             "fqsen": "\\CodeIgniter\\Debug\\Timer\u003A\u003Astart\u0028\u0029",
@@ -12873,7 +12873,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\CodeIgniter\\Debug\\Toolbar\\Collectors\\Database\u003A\u003A__construct\u0028\u0029",
             "name": "__construct",
-            "summary": "Constructor",
+            "summary": "",
             "url": "classes/CodeIgniter-Debug-Toolbar-Collectors-Database.html#method___construct"
         },                {
             "fqsen": "\\CodeIgniter\\Debug\\Toolbar\\Collectors\\Database\u003A\u003AformatTimelineData\u0028\u0029",
@@ -14018,7 +14018,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\CodeIgniter\\Encryption\\Handlers\\BaseHandler\u003A\u003A__construct\u0028\u0029",
             "name": "__construct",
-            "summary": "Constructor",
+            "summary": "",
             "url": "classes/CodeIgniter-Encryption-Handlers-BaseHandler.html#method___construct"
         },                {
             "fqsen": "\\CodeIgniter\\Encryption\\Handlers\\BaseHandler\u003A\u003Asubstr\u0028\u0029",
@@ -14553,7 +14553,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\CodeIgniter\\Events\\Events",
             "name": "Events",
-            "summary": "Events",
+            "summary": "",
             "url": "classes/CodeIgniter-Events-Events.html"
         },                {
             "fqsen": "\\CodeIgniter\\Events\\Events\u003A\u003Ainitialize\u0028\u0029",
@@ -14683,7 +14683,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\CodeIgniter\\Exceptions\\DownloadException",
             "name": "DownloadException",
-            "summary": "Class\u0020DownloadException",
+            "summary": "Exception\u0020thrown\u0020if\u0020an\u0020error\u0020which\u0020can\u0020only\u0020be\u0020found\u0020on\u0020runtime\u0020occurs.",
             "url": "classes/CodeIgniter-Exceptions-DownloadException.html"
         },                {
             "fqsen": "\\CodeIgniter\\Exceptions\\DownloadException\u003A\u003AforCannotSetFilePath\u0028\u0029",
@@ -14718,7 +14718,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\CodeIgniter\\Exceptions\\FrameworkException",
             "name": "FrameworkException",
-            "summary": "Class\u0020FrameworkException",
+            "summary": "A\u0020collection\u0020of\u0020exceptions\u0020thrown\u0020by\u0020the\u0020framework\nthat\u0020can\u0020only\u0020be\u0020determined\u0020at\u0020run\u0020time.",
             "url": "classes/CodeIgniter-Exceptions-FrameworkException.html"
         },                {
             "fqsen": "\\CodeIgniter\\Exceptions\\FrameworkException\u003A\u003AforEnabledZlibOutputCompression\u0028\u0029",
@@ -15168,7 +15168,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\CodeIgniter\\Filters\\Exceptions\\FilterException",
             "name": "FilterException",
-            "summary": "FilterException",
+            "summary": "Exception\u0020thrown\u0020if\u0020the\u0020value\u0020of\u0020the\u0020Config\u0020class\u0020is\u0020invalid\u0020or\u0020the\u0020type\u0020is\nincorrect.",
             "url": "classes/CodeIgniter-Filters-Exceptions-FilterException.html"
         },                {
             "fqsen": "\\CodeIgniter\\Filters\\Exceptions\\FilterException\u003A\u003AforNoAlias\u0028\u0029",
@@ -15198,12 +15198,12 @@ Search.appendIndex(
         },                {
             "fqsen": "\\CodeIgniter\\Filters\\Filters",
             "name": "Filters",
-            "summary": "Filters",
+            "summary": "",
             "url": "classes/CodeIgniter-Filters-Filters.html"
         },                {
             "fqsen": "\\CodeIgniter\\Filters\\Filters\u003A\u003A__construct\u0028\u0029",
             "name": "__construct",
-            "summary": "Constructor.",
+            "summary": "",
             "url": "classes/CodeIgniter-Filters-Filters.html#method___construct"
         },                {
             "fqsen": "\\CodeIgniter\\Filters\\Filters\u003A\u003AdiscoverFilters\u0028\u0029",
@@ -15508,7 +15508,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\CodeIgniter\\Format\\Exceptions\\FormatException",
             "name": "FormatException",
-            "summary": "FormatException",
+            "summary": "Exception\u0020thrown\u0020if\u0020an\u0020error\u0020which\u0020can\u0020only\u0020be\u0020found\u0020on\u0020runtime\u0020occurs.",
             "url": "classes/CodeIgniter-Format-Exceptions-FormatException.html"
         },                {
             "fqsen": "\\CodeIgniter\\Format\\Exceptions\\FormatException\u003A\u003AforInvalidFormatter\u0028\u0029",
@@ -16323,12 +16323,12 @@ Search.appendIndex(
         },                {
             "fqsen": "\\CodeIgniter\\Honeypot\\Honeypot",
             "name": "Honeypot",
-            "summary": "class\u0020Honeypot",
+            "summary": "",
             "url": "classes/CodeIgniter-Honeypot-Honeypot.html"
         },                {
             "fqsen": "\\CodeIgniter\\Honeypot\\Honeypot\u003A\u003A__construct\u0028\u0029",
             "name": "__construct",
-            "summary": "Constructor.",
+            "summary": "",
             "url": "classes/CodeIgniter-Honeypot-Honeypot.html#method___construct"
         },                {
             "fqsen": "\\CodeIgniter\\Honeypot\\Honeypot\u003A\u003AhasContent\u0028\u0029",
@@ -16358,7 +16358,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\CodeIgniter\\HTTP\\CLIRequest\u003A\u003A__construct\u0028\u0029",
             "name": "__construct",
-            "summary": "Constructor",
+            "summary": "",
             "url": "classes/CodeIgniter-HTTP-CLIRequest.html#method___construct"
         },                {
             "fqsen": "\\CodeIgniter\\HTTP\\CLIRequest\u003A\u003AgetPath\u0028\u0029",
@@ -17158,7 +17158,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\CodeIgniter\\HTTP\\DownloadResponse\u003A\u003A__construct\u0028\u0029",
             "name": "__construct",
-            "summary": "Constructor.",
+            "summary": "",
             "url": "classes/CodeIgniter-HTTP-DownloadResponse.html#method___construct"
         },                {
             "fqsen": "\\CodeIgniter\\HTTP\\DownloadResponse\u003A\u003AsetBinary\u0028\u0029",
@@ -17408,7 +17408,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\CodeIgniter\\HTTP\\Exceptions\\RedirectException",
             "name": "RedirectException",
-            "summary": "RedirectException",
+            "summary": "Exception\u0020thrown\u0020if\u0020an\u0020error\u0020which\u0020can\u0020only\u0020be\u0020found\u0020on\u0020runtime\u0020occurs.",
             "url": "classes/CodeIgniter-HTTP-Exceptions-RedirectException.html"
         },                {
             "fqsen": "\\CodeIgniter\\HTTP\\Exceptions\\RedirectException\u003A\u003A__construct\u0028\u0029",
@@ -17433,7 +17433,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\CodeIgniter\\HTTP\\Files\\FileCollection",
             "name": "FileCollection",
-            "summary": "Class\u0020FileCollection",
+            "summary": "Provides\u0020easy\u0020access\u0020to\u0020uploaded\u0020files\u0020for\u0020a\u0020request.",
             "url": "classes/CodeIgniter-HTTP-Files-FileCollection.html"
         },                {
             "fqsen": "\\CodeIgniter\\HTTP\\Files\\FileCollection\u003A\u003Aall\u0028\u0029",
@@ -17723,12 +17723,12 @@ Search.appendIndex(
         },                {
             "fqsen": "\\CodeIgniter\\HTTP\\IncomingRequest",
             "name": "IncomingRequest",
-            "summary": "Class\u0020IncomingRequest",
+            "summary": "Represents\u0020an\u0020incoming,\u0020server\u002Dside\u0020HTTP\u0020request.",
             "url": "classes/CodeIgniter-HTTP-IncomingRequest.html"
         },                {
             "fqsen": "\\CodeIgniter\\HTTP\\IncomingRequest\u003A\u003A__construct\u0028\u0029",
             "name": "__construct",
-            "summary": "Constructor",
+            "summary": "",
             "url": "classes/CodeIgniter-HTTP-IncomingRequest.html#method___construct"
         },                {
             "fqsen": "\\CodeIgniter\\HTTP\\IncomingRequest\u003A\u003AgetPostMaxSize\u0028\u0029",
@@ -18178,12 +18178,12 @@ Search.appendIndex(
         },                {
             "fqsen": "\\CodeIgniter\\HTTP\\Negotiate",
             "name": "Negotiate",
-            "summary": "Class\u0020Negotiate",
+            "summary": "Provides\u0020methods\u0020to\u0020negotiate\u0020with\u0020the\u0020HTTP\u0020headers\u0020to\u0020determine\u0020the\u0020best\ntype\u0020match\u0020between\u0020what\u0020the\u0020application\u0020supports\u0020and\u0020what\u0020the\u0020requesting\nserver\u0020wants.",
             "url": "classes/CodeIgniter-HTTP-Negotiate.html"
         },                {
             "fqsen": "\\CodeIgniter\\HTTP\\Negotiate\u003A\u003A__construct\u0028\u0029",
             "name": "__construct",
-            "summary": "Constructor",
+            "summary": "",
             "url": "classes/CodeIgniter-HTTP-Negotiate.html#method___construct"
         },                {
             "fqsen": "\\CodeIgniter\\HTTP\\Negotiate\u003A\u003AsetRequest\u0028\u0029",
@@ -18393,7 +18393,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\CodeIgniter\\HTTP\\Request\u003A\u003A__construct\u0028\u0029",
             "name": "__construct",
-            "summary": "Constructor.",
+            "summary": "",
             "url": "classes/CodeIgniter-HTTP-Request.html#method___construct"
         },                {
             "fqsen": "\\CodeIgniter\\HTTP\\Request\u003A\u003AsetMethod\u0028\u0029",
@@ -18508,7 +18508,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\CodeIgniter\\HTTP\\Response\u003A\u003A__construct\u0028\u0029",
             "name": "__construct",
-            "summary": "Constructor",
+            "summary": "",
             "url": "classes/CodeIgniter-HTTP-Response.html#method___construct"
         },                {
             "fqsen": "\\CodeIgniter\\HTTP\\Response\u003A\u003AgetStatusCode\u0028\u0029",
@@ -19158,7 +19158,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\CodeIgniter\\HTTP\\SiteURI\u003A\u003A__construct\u0028\u0029",
             "name": "__construct",
-            "summary": "Constructor.",
+            "summary": "",
             "url": "classes/CodeIgniter-HTTP-SiteURI.html#method___construct"
         },                {
             "fqsen": "\\CodeIgniter\\HTTP\\SiteURI\u003A\u003AparseRelativePath\u0028\u0029",
@@ -19353,7 +19353,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\CodeIgniter\\HTTP\\URI\u003A\u003A__construct\u0028\u0029",
             "name": "__construct",
-            "summary": "Constructor.",
+            "summary": "",
             "url": "classes/CodeIgniter-HTTP-URI.html#method___construct"
         },                {
             "fqsen": "\\CodeIgniter\\HTTP\\URI\u003A\u003AsetSilent\u0028\u0029",
@@ -19638,7 +19638,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\CodeIgniter\\HTTP\\UserAgent\u003A\u003A__construct\u0028\u0029",
             "name": "__construct",
-            "summary": "Constructor",
+            "summary": "Sets\u0020the\u0020User\u0020Agent\u0020and\u0020runs\u0020the\u0020compilation\u0020routine",
             "url": "classes/CodeIgniter-HTTP-UserAgent.html#method___construct"
         },                {
             "fqsen": "\\CodeIgniter\\HTTP\\UserAgent\u003A\u003A\u0024isBrowser",
@@ -19773,7 +19773,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\CodeIgniter\\I18n\\Exceptions\\I18nException",
             "name": "I18nException",
-            "summary": "I18nException",
+            "summary": "A\u0020collection\u0020of\u0020exceptions\u0020thrown\u0020by\u0020the\u0020framework\nthat\u0020can\u0020only\u0020be\u0020determined\u0020at\u0020run\u0020time.",
             "url": "classes/CodeIgniter-I18n-Exceptions-I18nException.html"
         },                {
             "fqsen": "\\CodeIgniter\\I18n\\Exceptions\\I18nException\u003A\u003AforInvalidFormat\u0028\u0029",
@@ -19948,7 +19948,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\CodeIgniter\\I18n\\TimeTrait\u003A\u003A__construct\u0028\u0029",
             "name": "__construct",
-            "summary": "Time\u0020constructor.",
+            "summary": "",
             "url": "classes/CodeIgniter-I18n-TimeTrait.html#method___construct"
         },                {
             "fqsen": "\\CodeIgniter\\I18n\\TimeTrait\u003A\u003Anow\u0028\u0029",
@@ -20343,7 +20343,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\CodeIgniter\\Images\\Exceptions\\ImageException",
             "name": "ImageException",
-            "summary": "Class\u0020FrameworkException",
+            "summary": "A\u0020collection\u0020of\u0020exceptions\u0020thrown\u0020by\u0020the\u0020framework\nthat\u0020can\u0020only\u0020be\u0020determined\u0020at\u0020run\u0020time.",
             "url": "classes/CodeIgniter-Images-Exceptions-ImageException.html"
         },                {
             "fqsen": "\\CodeIgniter\\Images\\Exceptions\\ImageException\u003A\u003AforMissingImage\u0028\u0029",
@@ -20403,7 +20403,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\CodeIgniter\\Images\\Handlers\\BaseHandler\u003A\u003A__construct\u0028\u0029",
             "name": "__construct",
-            "summary": "Constructor.",
+            "summary": "",
             "url": "classes/CodeIgniter-Images-Handlers-BaseHandler.html#method___construct"
         },                {
             "fqsen": "\\CodeIgniter\\Images\\Handlers\\BaseHandler\u003A\u003AwithFile\u0028\u0029",
@@ -20633,7 +20633,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\CodeIgniter\\Images\\Handlers\\GDHandler\u003A\u003A__construct\u0028\u0029",
             "name": "__construct",
-            "summary": "Constructor.",
+            "summary": "",
             "url": "classes/CodeIgniter-Images-Handlers-GDHandler.html#method___construct"
         },                {
             "fqsen": "\\CodeIgniter\\Images\\Handlers\\GDHandler\u003A\u003A_rotate\u0028\u0029",
@@ -20718,7 +20718,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\CodeIgniter\\Images\\Handlers\\ImageMagickHandler\u003A\u003A__construct\u0028\u0029",
             "name": "__construct",
-            "summary": "Constructor.",
+            "summary": "",
             "url": "classes/CodeIgniter-Images-Handlers-ImageMagickHandler.html#method___construct"
         },                {
             "fqsen": "\\CodeIgniter\\Images\\Handlers\\ImageMagickHandler\u003A\u003AensureResource\u0028\u0029",
@@ -20973,7 +20973,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\CodeIgniter\\Log\\Exceptions\\LogException",
             "name": "LogException",
-            "summary": "Class\u0020FrameworkException",
+            "summary": "A\u0020collection\u0020of\u0020exceptions\u0020thrown\u0020by\u0020the\u0020framework\nthat\u0020can\u0020only\u0020be\u0020determined\u0020at\u0020run\u0020time.",
             "url": "classes/CodeIgniter-Log-Exceptions-LogException.html"
         },                {
             "fqsen": "\\CodeIgniter\\Log\\Exceptions\\LogException\u003A\u003AforInvalidLogLevel\u0028\u0029",
@@ -21073,7 +21073,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\CodeIgniter\\Log\\Handlers\\ErrorlogHandler\u003A\u003A__construct\u0028\u0029",
             "name": "__construct",
-            "summary": "Constructor.",
+            "summary": "",
             "url": "classes/CodeIgniter-Log-Handlers-ErrorlogHandler.html#method___construct"
         },                {
             "fqsen": "\\CodeIgniter\\Log\\Handlers\\ErrorlogHandler\u003A\u003Ahandle\u0028\u0029",
@@ -21158,7 +21158,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\CodeIgniter\\Log\\Logger\u003A\u003A__construct\u0028\u0029",
             "name": "__construct",
-            "summary": "Constructor.",
+            "summary": "",
             "url": "classes/CodeIgniter-Log-Logger.html#method___construct"
         },                {
             "fqsen": "\\CodeIgniter\\Log\\Logger\u003A\u003Aemergency\u0028\u0029",
@@ -21483,7 +21483,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\CodeIgniter\\Pager\\Exceptions\\PagerException",
             "name": "PagerException",
-            "summary": "Class\u0020FrameworkException",
+            "summary": "A\u0020collection\u0020of\u0020exceptions\u0020thrown\u0020by\u0020the\u0020framework\nthat\u0020can\u0020only\u0020be\u0020determined\u0020at\u0020run\u0020time.",
             "url": "classes/CodeIgniter-Pager-Exceptions-PagerException.html"
         },                {
             "fqsen": "\\CodeIgniter\\Pager\\Exceptions\\PagerException\u003A\u003AforInvalidTemplate\u0028\u0029",
@@ -21498,12 +21498,12 @@ Search.appendIndex(
         },                {
             "fqsen": "\\CodeIgniter\\Pager\\Pager",
             "name": "Pager",
-            "summary": "Class\u0020Pager",
+            "summary": "The\u0020Pager\u0020class\u0020provides\u0020semi\u002Dautomatic\u0020and\u0020manual\u0020methods\u0020for\u0020creating\npagination\u0020links\u0020and\u0020reading\u0020the\u0020current\u0020url\u0027s\u0020query\u0020variable,\u0020\u0022page\u0022\nto\u0020determine\u0020the\u0020current\u0020page.\u0020This\u0020class\u0020can\u0020support\u0020multiple\npaginations\u0020on\u0020a\u0020single\u0020page.",
             "url": "classes/CodeIgniter-Pager-Pager.html"
         },                {
             "fqsen": "\\CodeIgniter\\Pager\\Pager\u003A\u003A__construct\u0028\u0029",
             "name": "__construct",
-            "summary": "Constructor.",
+            "summary": "",
             "url": "classes/CodeIgniter-Pager-Pager.html#method___construct"
         },                {
             "fqsen": "\\CodeIgniter\\Pager\\Pager\u003A\u003Alinks\u0028\u0029",
@@ -21713,7 +21713,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\CodeIgniter\\Pager\\PagerRenderer",
             "name": "PagerRenderer",
-            "summary": "Class\u0020PagerRenderer",
+            "summary": "This\u0020class\u0020is\u0020passed\u0020to\u0020the\u0020view\u0020that\u0020describes\u0020the\u0020pagination,\nand\u0020is\u0020used\u0020to\u0020get\u0020the\u0020link\u0020information\u0020and\u0020provide\u0020utility\nmethods\u0020needed\u0020to\u0020work\u0020with\u0020pagination.",
             "url": "classes/CodeIgniter-Pager-PagerRenderer.html"
         },                {
             "fqsen": "\\CodeIgniter\\Pager\\PagerRenderer\u003A\u003A__construct\u0028\u0029",
@@ -22108,7 +22108,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\CodeIgniter\\RESTful\\BaseResource\u003A\u003AinitController\u0028\u0029",
             "name": "initController",
-            "summary": "Constructor.",
+            "summary": "",
             "url": "classes/CodeIgniter-RESTful-BaseResource.html#method_initController"
         },                {
             "fqsen": "\\CodeIgniter\\RESTful\\BaseResource\u003A\u003AsetModel\u0028\u0029",
@@ -22623,7 +22623,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\CodeIgniter\\Router\\Exceptions\\RouterException",
             "name": "RouterException",
-            "summary": "RouterException",
+            "summary": "A\u0020collection\u0020of\u0020exceptions\u0020thrown\u0020by\u0020the\u0020framework\nthat\u0020can\u0020only\u0020be\u0020determined\u0020at\u0020run\u0020time.",
             "url": "classes/CodeIgniter-Router-Exceptions-RouterException.html"
         },                {
             "fqsen": "\\CodeIgniter\\Router\\Exceptions\\RouterException\u003A\u003AforInvalidParameterType\u0028\u0029",
@@ -22663,7 +22663,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\CodeIgniter\\Router\\RouteCollection\u003A\u003A__construct\u0028\u0029",
             "name": "__construct",
-            "summary": "Constructor",
+            "summary": "",
             "url": "classes/CodeIgniter-Router-RouteCollection.html#method___construct"
         },                {
             "fqsen": "\\CodeIgniter\\Router\\RouteCollection\u003A\u003AloadRoutes\u0028\u0029",
@@ -23103,7 +23103,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\CodeIgniter\\Router\\RouteCollectionInterface",
             "name": "RouteCollectionInterface",
-            "summary": "Interface\u0020RouteCollectionInterface",
+            "summary": "A\u0020Route\u0020Collection\u0027s\u0020sole\u0020job\u0020is\u0020to\u0020hold\u0020a\u0020series\u0020of\u0020routes.\u0020The\u0020required\nnumber\u0020of\u0020methods\u0020is\u0020kept\u0020very\u0020small\u0020on\u0020purpose,\u0020but\u0020implementors\u0020may\nadd\u0020a\u0020number\u0020of\u0020additional\u0020methods\u0020to\u0020customize\u0020how\u0020the\u0020routes\u0020are\u0020defined.",
             "url": "classes/CodeIgniter-Router-RouteCollectionInterface.html"
         },                {
             "fqsen": "\\CodeIgniter\\Router\\RouteCollectionInterface\u003A\u003Aadd\u0028\u0029",
@@ -23508,7 +23508,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\CodeIgniter\\Security\\Exceptions\\SecurityException",
             "name": "SecurityException",
-            "summary": "Class\u0020FrameworkException",
+            "summary": "A\u0020collection\u0020of\u0020exceptions\u0020thrown\u0020by\u0020the\u0020framework\nthat\u0020can\u0020only\u0020be\u0020determined\u0020at\u0020run\u0020time.",
             "url": "classes/CodeIgniter-Security-Exceptions-SecurityException.html"
         },                {
             "fqsen": "\\CodeIgniter\\Security\\Exceptions\\SecurityException\u003A\u003AforDisallowedAction\u0028\u0029",
@@ -23538,12 +23538,12 @@ Search.appendIndex(
         },                {
             "fqsen": "\\CodeIgniter\\Security\\Security",
             "name": "Security",
-            "summary": "Class\u0020Security",
+            "summary": "Provides\u0020methods\u0020that\u0020help\u0020protect\u0020your\u0020site\u0020against\nCross\u002DSite\u0020Request\u0020Forgery\u0020attacks.",
             "url": "classes/CodeIgniter-Security-Security.html"
         },                {
             "fqsen": "\\CodeIgniter\\Security\\Security\u003A\u003A__construct\u0028\u0029",
             "name": "__construct",
-            "summary": "Constructor.",
+            "summary": "Stores\u0020our\u0020configuration\u0020and\u0020fires\u0020off\u0020the\u0020init\u0028\u0029\u0020method\u0020to\u0020setup\ninitial\u0020state.",
             "url": "classes/CodeIgniter-Security-Security.html#method___construct"
         },                {
             "fqsen": "\\CodeIgniter\\Security\\Security\u003A\u003AisCSRFCookie\u0028\u0029",
@@ -23783,7 +23783,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\CodeIgniter\\Session\\Exceptions\\SessionException",
             "name": "SessionException",
-            "summary": "Class\u0020FrameworkException",
+            "summary": "A\u0020collection\u0020of\u0020exceptions\u0020thrown\u0020by\u0020the\u0020framework\nthat\u0020can\u0020only\u0020be\u0020determined\u0020at\u0020run\u0020time.",
             "url": "classes/CodeIgniter-Session-Exceptions-SessionException.html"
         },                {
             "fqsen": "\\CodeIgniter\\Session\\Exceptions\\SessionException\u003A\u003AforMissingDatabaseTable\u0028\u0029",
@@ -24953,7 +24953,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\CodeIgniter\\Test\\Constraints\\SeeInDatabase\u003A\u003A__construct\u0028\u0029",
             "name": "__construct",
-            "summary": "SeeInDatabase\u0020constructor.",
+            "summary": "",
             "url": "classes/CodeIgniter-Test-Constraints-SeeInDatabase.html#method___construct"
         },                {
             "fqsen": "\\CodeIgniter\\Test\\Constraints\\SeeInDatabase\u003A\u003Amatches\u0028\u0029",
@@ -25073,7 +25073,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\CodeIgniter\\Test\\DatabaseTestTrait",
             "name": "DatabaseTestTrait",
-            "summary": "DatabaseTestTrait",
+            "summary": "Provides\u0020functionality\u0020for\u0020refreshing\/seeding\nthe\u0020database\u0020during\u0020testing.",
             "url": "classes/CodeIgniter-Test-DatabaseTestTrait.html"
         },                {
             "fqsen": "\\CodeIgniter\\Test\\DatabaseTestTrait\u003A\u003AsetUpDatabase\u0028\u0029",
@@ -25188,7 +25188,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\CodeIgniter\\Test\\DOMParser\u003A\u003A__construct\u0028\u0029",
             "name": "__construct",
-            "summary": "Constructor.",
+            "summary": "",
             "url": "classes/CodeIgniter-Test-DOMParser.html#method___construct"
         },                {
             "fqsen": "\\CodeIgniter\\Test\\DOMParser\u003A\u003AgetBody\u0028\u0029",
@@ -25268,7 +25268,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\CodeIgniter\\Test\\Fabricator",
             "name": "Fabricator",
-            "summary": "Fabricator",
+            "summary": "Bridge\u0020class\u0020for\u0020using\u0020Faker\u0020to\u0020create\u0020example\u0020data\u0020based\u0020on\nmodel\u0020specifications.",
             "url": "classes/CodeIgniter-Test-Fabricator.html"
         },                {
             "fqsen": "\\CodeIgniter\\Test\\Fabricator\u003A\u003A__construct\u0028\u0029",
@@ -25438,7 +25438,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\CodeIgniter\\Test\\FeatureTestTrait",
             "name": "FeatureTestTrait",
-            "summary": "Trait\u0020FeatureTestTrait",
+            "summary": "Provides\u0020additional\u0020utilities\u0020for\u0020doing\u0020full\u0020HTTP\u0020testing\nagainst\u0020your\u0020application\u0020in\u0020trait\u0020format.",
             "url": "classes/CodeIgniter-Test-FeatureTestTrait.html"
         },                {
             "fqsen": "\\CodeIgniter\\Test\\FeatureTestTrait\u003A\u003AwithRoutes\u0028\u0029",
@@ -25688,7 +25688,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\CodeIgniter\\Test\\Interfaces\\FabricatorModel",
             "name": "FabricatorModel",
-            "summary": "FabricatorModel",
+            "summary": "An\u0020interface\u0020defining\u0020the\u0020required\u0020methods\u0020and\u0020properties\nneeded\u0020for\u0020a\u0020model\u0020to\u0020qualify\u0020for\u0020use\u0020with\u0020the\u0020Fabricator\u0020class.",
             "url": "classes/CodeIgniter-Test-Interfaces-FabricatorModel.html"
         },                {
             "fqsen": "\\CodeIgniter\\Test\\Interfaces\\FabricatorModel\u003A\u003Afind\u0028\u0029",
@@ -25763,7 +25763,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\CodeIgniter\\Test\\Mock\\MockBuilder",
             "name": "MockBuilder",
-            "summary": "Class\u0020BaseBuilder",
+            "summary": "Provides\u0020the\u0020core\u0020Query\u0020Builder\u0020methods.",
             "url": "classes/CodeIgniter-Test-Mock-MockBuilder.html"
         },                {
             "fqsen": "\\CodeIgniter\\Test\\Mock\\MockBuilder\u003A\u003A\u0024supportedIgnoreStatements",
@@ -26123,7 +26123,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\CodeIgniter\\Test\\Mock\\MockEvents",
             "name": "MockEvents",
-            "summary": "Events",
+            "summary": "",
             "url": "classes/CodeIgniter-Test-Mock-MockEvents.html"
         },                {
             "fqsen": "\\CodeIgniter\\Test\\Mock\\MockEvents\u003A\u003AgetListeners\u0028\u0029",
@@ -26163,7 +26163,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\CodeIgniter\\Test\\Mock\\MockIncomingRequest",
             "name": "MockIncomingRequest",
-            "summary": "Class\u0020IncomingRequest",
+            "summary": "Represents\u0020an\u0020incoming,\u0020server\u002Dside\u0020HTTP\u0020request.",
             "url": "classes/CodeIgniter-Test-Mock-MockIncomingRequest.html"
         },                {
             "fqsen": "\\CodeIgniter\\Test\\Mock\\MockInputOutput",
@@ -26383,7 +26383,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\CodeIgniter\\Test\\Mock\\MockSecurity",
             "name": "MockSecurity",
-            "summary": "Class\u0020Security",
+            "summary": "Provides\u0020methods\u0020that\u0020help\u0020protect\u0020your\u0020site\u0020against\nCross\u002DSite\u0020Request\u0020Forgery\u0020attacks.",
             "url": "classes/CodeIgniter-Test-Mock-MockSecurity.html"
         },                {
             "fqsen": "\\CodeIgniter\\Test\\Mock\\MockSecurity\u003A\u003AdoSendCookie\u0028\u0029",
@@ -26423,7 +26423,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\CodeIgniter\\Test\\Mock\\MockSession",
             "name": "MockSession",
-            "summary": "Class\u0020MockSession",
+            "summary": "Provides\u0020a\u0020safe\u0020way\u0020to\u0020test\u0020the\u0020Session\u0020class\u0020itself,\nthat\u0020doesn\u0027t\u0020interact\u0020with\u0020the\u0020session\u0020or\u0020cookies\u0020at\u0020all.",
             "url": "classes/CodeIgniter-Test-Mock-MockSession.html"
         },                {
             "fqsen": "\\CodeIgniter\\Test\\Mock\\MockSession\u003A\u003AsetSaveHandler\u0028\u0029",
@@ -26768,12 +26768,12 @@ Search.appendIndex(
         },                {
             "fqsen": "\\CodeIgniter\\Throttle\\Throttler",
             "name": "Throttler",
-            "summary": "Class\u0020Throttler",
+            "summary": "Uses\u0020an\u0020implementation\u0020of\u0020the\u0020Token\u0020Bucket\u0020algorithm\u0020to\u0020implement\u0020a\n\u0022rolling\u0020window\u0022\u0020type\u0020of\u0020throttling\u0020that\u0020can\u0020be\u0020used\u0020for\u0020rate\u0020limiting\nan\u0020API\u0020or\u0020any\u0020other\u0020request.",
             "url": "classes/CodeIgniter-Throttle-Throttler.html"
         },                {
             "fqsen": "\\CodeIgniter\\Throttle\\Throttler\u003A\u003A__construct\u0028\u0029",
             "name": "__construct",
-            "summary": "Constructor.",
+            "summary": "",
             "url": "classes/CodeIgniter-Throttle-Throttler.html#method___construct"
         },                {
             "fqsen": "\\CodeIgniter\\Throttle\\Throttler\u003A\u003AgetTokenTime\u0028\u0029",
@@ -26853,7 +26853,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\CodeIgniter\\Traits\\PropertiesTrait",
             "name": "PropertiesTrait",
-            "summary": "Trait\u0020PropertiesTrait",
+            "summary": "Provides\u0020utilities\u0020for\u0020reading\u0020and\u0020writing\nclass\u0020properties,\u0020primarily\u0020for\u0020limiting\u0020access\nto\u0020public\u0020properties.",
             "url": "classes/CodeIgniter-Traits-PropertiesTrait.html"
         },                {
             "fqsen": "\\CodeIgniter\\Traits\\PropertiesTrait\u003A\u003Afill\u0028\u0029",
@@ -26933,7 +26933,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\CodeIgniter\\Validation\\CreditCardRules",
             "name": "CreditCardRules",
-            "summary": "Class\u0020CreditCardRules",
+            "summary": "Provides\u0020validation\u0020methods\u0020for\u0020common\u0020credit\u002Dcard\u0020inputs.",
             "url": "classes/CodeIgniter-Validation-CreditCardRules.html"
         },                {
             "fqsen": "\\CodeIgniter\\Validation\\CreditCardRules\u003A\u003Avalid_cc_number\u0028\u0029",
@@ -26968,7 +26968,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\CodeIgniter\\Validation\\Exceptions\\ValidationException",
             "name": "ValidationException",
-            "summary": "Class\u0020FrameworkException",
+            "summary": "A\u0020collection\u0020of\u0020exceptions\u0020thrown\u0020by\u0020the\u0020framework\nthat\u0020can\u0020only\u0020be\u0020determined\u0020at\u0020run\u0020time.",
             "url": "classes/CodeIgniter-Validation-Exceptions-ValidationException.html"
         },                {
             "fqsen": "\\CodeIgniter\\Validation\\Exceptions\\ValidationException\u003A\u003AforRuleNotFound\u0028\u0029",
@@ -27238,7 +27238,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\CodeIgniter\\Validation\\StrictRules\\CreditCardRules",
             "name": "CreditCardRules",
-            "summary": "Class\u0020CreditCardRules",
+            "summary": "Provides\u0020validation\u0020methods\u0020for\u0020common\u0020credit\u002Dcard\u0020inputs.",
             "url": "classes/CodeIgniter-Validation-StrictRules-CreditCardRules.html"
         },                {
             "fqsen": "\\CodeIgniter\\Validation\\StrictRules\\CreditCardRules\u003A\u003A__construct\u0028\u0029",
@@ -27263,7 +27263,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\CodeIgniter\\Validation\\StrictRules\\FileRules\u003A\u003A__construct\u0028\u0029",
             "name": "__construct",
-            "summary": "Constructor.",
+            "summary": "",
             "url": "classes/CodeIgniter-Validation-StrictRules-FileRules.html#method___construct"
         },                {
             "fqsen": "\\CodeIgniter\\Validation\\StrictRules\\FileRules\u003A\u003Auploaded\u0028\u0029",
@@ -27568,7 +27568,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\CodeIgniter\\Validation\\Validation\u003A\u003A__construct\u0028\u0029",
             "name": "__construct",
-            "summary": "Validation\u0020constructor.",
+            "summary": "",
             "url": "classes/CodeIgniter-Validation-Validation.html#method___construct"
         },                {
             "fqsen": "\\CodeIgniter\\Validation\\Validation\u003A\u003Arun\u0028\u0029",
@@ -27883,12 +27883,12 @@ Search.appendIndex(
         },                {
             "fqsen": "\\CodeIgniter\\View\\Cell",
             "name": "Cell",
-            "summary": "Class\u0020Cell",
+            "summary": "A\u0020simple\u0020class\u0020that\u0020can\u0020call\u0020any\u0020other\u0020class\u0020that\u0020can\u0020be\u0020loaded,\nand\u0020echo\u0020out\u0020it\u0027s\u0020result.\u0020Intended\u0020for\u0020displaying\u0020small\u0020blocks\u0020of\ncontent\u0020within\u0020views\u0020that\u0020can\u0020be\u0020managed\u0020by\u0020other\u0020libraries\u0020and\nnot\u0020require\u0020they\u0020are\u0020loaded\u0020within\u0020controller.",
             "url": "classes/CodeIgniter-View-Cell.html"
         },                {
             "fqsen": "\\CodeIgniter\\View\\Cell\u003A\u003A__construct\u0028\u0029",
             "name": "__construct",
-            "summary": "Cell\u0020constructor.",
+            "summary": "",
             "url": "classes/CodeIgniter-View-Cell.html#method___construct"
         },                {
             "fqsen": "\\CodeIgniter\\View\\Cell\u003A\u003Arender\u0028\u0029",
@@ -27928,7 +27928,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\CodeIgniter\\View\\Cells\\Cell",
             "name": "Cell",
-            "summary": "Class\u0020Cell",
+            "summary": "The\u0020base\u0020class\u0020that\u0020View\u0020Cells\u0020should\u0020extend.",
             "url": "classes/CodeIgniter-View-Cells-Cell.html"
         },                {
             "fqsen": "\\CodeIgniter\\View\\Cells\\Cell\u003A\u003Arender\u0028\u0029",
@@ -27958,7 +27958,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\CodeIgniter\\View\\Exceptions\\ViewException",
             "name": "ViewException",
-            "summary": "Class\u0020FrameworkException",
+            "summary": "A\u0020collection\u0020of\u0020exceptions\u0020thrown\u0020by\u0020the\u0020framework\nthat\u0020can\u0020only\u0020be\u0020determined\u0020at\u0020run\u0020time.",
             "url": "classes/CodeIgniter-View-Exceptions-ViewException.html"
         },                {
             "fqsen": "\\CodeIgniter\\View\\Exceptions\\ViewException\u003A\u003AforInvalidCellMethod\u0028\u0029",
@@ -28093,7 +28093,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\CodeIgniter\\View\\Parser\u003A\u003A__construct\u0028\u0029",
             "name": "__construct",
-            "summary": "Constructor",
+            "summary": "",
             "url": "classes/CodeIgniter-View-Parser.html#method___construct"
         },                {
             "fqsen": "\\CodeIgniter\\View\\Parser\u003A\u003Arender\u0028\u0029",
@@ -28368,7 +28368,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\CodeIgniter\\View\\RendererInterface",
             "name": "RendererInterface",
-            "summary": "Interface\u0020RendererInterface",
+            "summary": "The\u0020interface\u0020used\u0020for\u0020displaying\u0020Views\u0020and\/or\u0020theme\u0020files.",
             "url": "classes/CodeIgniter-View-RendererInterface.html"
         },                {
             "fqsen": "\\CodeIgniter\\View\\RendererInterface\u003A\u003Arender\u0028\u0029",
@@ -28533,7 +28533,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\CodeIgniter\\View\\View",
             "name": "View",
-            "summary": "Class\u0020View",
+            "summary": "",
             "url": "classes/CodeIgniter-View-View.html"
         },                {
             "fqsen": "\\CodeIgniter\\View\\View\u003A\u003A__construct\u0028\u0029",
