@@ -22381,6 +22381,16 @@ Search.appendIndex(
             "summary": "Scans\u0020the\u0020controller\u0020directory,\u0020attempting\u0020to\u0020locate\u0020a\u0020controller\u0020matching\u0020the\u0020supplied\u0020uri\u0020\u0060\u0024segments\u0060.",
             "url": "classes/CodeIgniter-Router-AutoRouter.html#method_scanControllers"
         },                {
+            "fqsen": "\\CodeIgniter\\Router\\AutoRouter\u003A\u003AisFile\u0028\u0029",
+            "name": "isFile",
+            "summary": "A\u0020path\u0020longer\u0020than\u0020PHP_MAXPATHLEN\u0020can\u0020never\u0020exist,\u0020and\u0020passing\u0020it\u0020to\nis_file\u0028\u0029\/is_dir\u0028\u0029\u0020emits\u0020a\u0020warning\u0020when\u0020open_basedir\u0020is\u0020set.",
+            "url": "classes/CodeIgniter-Router-AutoRouter.html#method_isFile"
+        },                {
+            "fqsen": "\\CodeIgniter\\Router\\AutoRouter\u003A\u003AisDir\u0028\u0029",
+            "name": "isDir",
+            "summary": "",
+            "url": "classes/CodeIgniter-Router-AutoRouter.html#method_isDir"
+        },                {
             "fqsen": "\\CodeIgniter\\Router\\AutoRouter\u003A\u003AisValidSegment\u0028\u0029",
             "name": "isValidSegment",
             "summary": "Returns\u0020true\u0020if\u0020the\u0020supplied\u0020\u0024segment\u0020string\u0020represents\u0020a\u0020valid\u0020PSR\u002D4\u0020compliant\u0020namespace\/directory\u0020segment",
@@ -22495,6 +22505,11 @@ Search.appendIndex(
             "name": "checkUriForMethod",
             "summary": "Check\u0020URI\u0020for\u0020method\u0020for\u0020\u0024translateUriToCamelCase",
             "url": "classes/CodeIgniter-Router-AutoRouterImproved.html#method_checkUriForMethod"
+        },                {
+            "fqsen": "\\CodeIgniter\\Router\\AutoRouterImproved\u003A\u003AcontrollerExists\u0028\u0029",
+            "name": "controllerExists",
+            "summary": "When\u0020open_basedir\u0020is\u0020set,\u0020autoloading\u0020an\u0020over\u002Dlong\u0020class\u0020name\u0020emits\na\u0020warning,\u0020so\u0020such\u0020a\u0020name\u0020is\u0020treated\u0020as\u0020not\u0020found.\u0020Half\u0020of\u0020the\u0020limit\nis\u0020left\u0020for\u0020the\u0020base\u0020directory,\u0020which\u0020is\u0020unknown\u0020here.\u0020This\u0020limit\u0020only\napplies\u0020when\u0020open_basedir\u0020is\u0020set\u003B\u0020otherwise\u0020class_exists\u0028\u0029\u0020decides.",
+            "url": "classes/CodeIgniter-Router-AutoRouterImproved.html#method_controllerExists"
         },                {
             "fqsen": "\\CodeIgniter\\Router\\AutoRouterImproved\u003A\u003AisValidSegment\u0028\u0029",
             "name": "isValidSegment",
