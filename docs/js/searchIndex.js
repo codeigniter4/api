@@ -15641,6 +15641,11 @@ Search.appendIndex(
             "summary": "Recursively\u0020attach\u0020\u0024row\u0020to\u0020the\u0020\u0024indexes\u0020path\u0020of\u0020values\u0020found\u0020by\n\u0060dot_array_search\u0028\u0029\u0060.",
             "url": "classes/CodeIgniter-Helpers-Array-ArrayHelper.html#method_arrayAttachIndexedValue"
         },                {
+            "fqsen": "\\CodeIgniter\\Helpers\\Array\\ArrayHelper\u003A\u003AnormalizeFloatKey\u0028\u0029",
+            "name": "normalizeFloatKey",
+            "summary": "Converts\u0020a\u0020float\u0020group\u0020key\u0020into\u0020an\u0020array\u0020key\u0020without\u0020losing\u0020precision.",
+            "url": "classes/CodeIgniter-Helpers-Array-ArrayHelper.html#method_normalizeFloatKey"
+        },                {
             "fqsen": "\\CodeIgniter\\Helpers\\Array\\ArrayHelper\u003A\u003ArecursiveDiff\u0028\u0029",
             "name": "recursiveDiff",
             "summary": "Compare\u0020recursively\u0020two\u0020associative\u0020arrays\u0020and\u0020return\u0020difference\u0020as\u0020new\u0020array.",
