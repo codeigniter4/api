@@ -6508,12 +6508,12 @@ Search.appendIndex(
         },                {
             "fqsen": "\\CodeIgniter\\Cookie\\Cookie\u003A\u003AoffsetSet\u0028\u0029",
             "name": "offsetSet",
-            "summary": "Offset\u0020to\u0020set.",
+            "summary": "",
             "url": "classes/CodeIgniter-Cookie-Cookie.html#method_offsetSet"
         },                {
             "fqsen": "\\CodeIgniter\\Cookie\\Cookie\u003A\u003AoffsetUnset\u0028\u0029",
             "name": "offsetUnset",
-            "summary": "Offset\u0020to\u0020unset.",
+            "summary": "",
             "url": "classes/CodeIgniter-Cookie-Cookie.html#method_offsetUnset"
         },                {
             "fqsen": "\\CodeIgniter\\Cookie\\Cookie\u003A\u003AtoHeaderString\u0028\u0029",
@@ -9418,7 +9418,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\CodeIgniter\\Database\\MySQLi\\Builder\u003A\u003A_fromTables\u0028\u0029",
             "name": "_fromTables",
-            "summary": "FROM\u0020tables",
+            "summary": "Groups\u0020tables\u0020in\u0020FROM\u0020clauses\u0020if\u0020needed,\u0020so\u0020there\u0020is\u0020no\u0020confusion\nabout\u0020operator\u0020precedence.",
             "url": "classes/CodeIgniter-Database-MySQLi-Builder.html#method__fromTables"
         },                {
             "fqsen": "\\CodeIgniter\\Database\\MySQLi\\Builder\u003A\u003A_updateBatch\u0028\u0029",
@@ -9618,7 +9618,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\CodeIgniter\\Database\\MySQLi\\Forge\u003A\u003A_createTableAttributes\u0028\u0029",
             "name": "_createTableAttributes",
-            "summary": "CREATE\u0020TABLE\u0020attributes",
+            "summary": "",
             "url": "classes/CodeIgniter-Database-MySQLi-Forge.html#method__createTableAttributes"
         },                {
             "fqsen": "\\CodeIgniter\\Database\\MySQLi\\Forge\u003A\u003A_alterTable\u0028\u0029",
@@ -9628,7 +9628,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\CodeIgniter\\Database\\MySQLi\\Forge\u003A\u003A_processColumn\u0028\u0029",
             "name": "_processColumn",
-            "summary": "Process\u0020column",
+            "summary": "Converts\u0020\u0024processedField\u0020array\u0020to\u0020field\u0020definition\u0020string.",
             "url": "classes/CodeIgniter-Database-MySQLi-Forge.html#method__processColumn"
         },                {
             "fqsen": "\\CodeIgniter\\Database\\MySQLi\\Forge\u003A\u003A_processIndexes\u0028\u0029",
@@ -10073,7 +10073,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\CodeIgniter\\Database\\OCI8\\Forge\u003A\u003A_processColumn\u0028\u0029",
             "name": "_processColumn",
-            "summary": "Process\u0020column",
+            "summary": "Converts\u0020\u0024processedField\u0020array\u0020to\u0020field\u0020definition\u0020string.",
             "url": "classes/CodeIgniter-Database-OCI8-Forge.html#method__processColumn"
         },                {
             "fqsen": "\\CodeIgniter\\Database\\OCI8\\Forge\u003A\u003A_attributeType\u0028\u0029",
@@ -10523,7 +10523,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\CodeIgniter\\Database\\Postgre\\Forge\u003A\u003A_createTableAttributes\u0028\u0029",
             "name": "_createTableAttributes",
-            "summary": "CREATE\u0020TABLE\u0020attributes",
+            "summary": "",
             "url": "classes/CodeIgniter-Database-Postgre-Forge.html#method__createTableAttributes"
         },                {
             "fqsen": "\\CodeIgniter\\Database\\Postgre\\Forge\u003A\u003A_alterTable\u0028\u0029",
@@ -10533,7 +10533,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\CodeIgniter\\Database\\Postgre\\Forge\u003A\u003A_processColumn\u0028\u0029",
             "name": "_processColumn",
-            "summary": "Process\u0020column",
+            "summary": "Converts\u0020\u0024processedField\u0020array\u0020to\u0020field\u0020definition\u0020string.",
             "url": "classes/CodeIgniter-Database-Postgre-Forge.html#method__processColumn"
         },                {
             "fqsen": "\\CodeIgniter\\Database\\Postgre\\Forge\u003A\u003A_attributeType\u0028\u0029",
@@ -11358,7 +11358,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\CodeIgniter\\Database\\SQLite3\\Forge\u003A\u003A_processColumn\u0028\u0029",
             "name": "_processColumn",
-            "summary": "Process\u0020column",
+            "summary": "Converts\u0020\u0024processedField\u0020array\u0020to\u0020field\u0020definition\u0020string.",
             "url": "classes/CodeIgniter-Database-SQLite3-Forge.html#method__processColumn"
         },                {
             "fqsen": "\\CodeIgniter\\Database\\SQLite3\\Forge\u003A\u003A_attributeType\u0028\u0029",
@@ -11943,7 +11943,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\CodeIgniter\\Database\\SQLSRV\\Forge\u003A\u003A_processColumn\u0028\u0029",
             "name": "_processColumn",
-            "summary": "Process\u0020column",
+            "summary": "Converts\u0020\u0024processedField\u0020array\u0020to\u0020field\u0020definition\u0020string.",
             "url": "classes/CodeIgniter-Database-SQLSRV-Forge.html#method__processColumn"
         },                {
             "fqsen": "\\CodeIgniter\\Database\\SQLSRV\\Forge\u003A\u003A_attributeType\u0028\u0029",
@@ -27048,7 +27048,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\CodeIgniter\\Validation\\FormatRules\u003A\u003Aalpha_numeric\u0028\u0029",
             "name": "alpha_numeric",
-            "summary": "Alphanumeric",
+            "summary": "",
             "url": "classes/CodeIgniter-Validation-FormatRules.html#method_alpha_numeric"
         },                {
             "fqsen": "\\CodeIgniter\\Validation\\FormatRules\u003A\u003Aalpha_numeric_space\u0028\u0029",
@@ -27103,12 +27103,12 @@ Search.appendIndex(
         },                {
             "fqsen": "\\CodeIgniter\\Validation\\FormatRules\u003A\u003Avalid_base64\u0028\u0029",
             "name": "valid_base64",
-            "summary": "Valid\u0020Base64",
+            "summary": "Tests\u0020a\u0020string\u0020for\u0020characters\u0020outside\u0020of\u0020the\u0020Base64\u0020alphabet\nas\u0020defined\u0020by\u0020RFC\u00202045\u0020http\u003A\/\/www.faqs.org\/rfcs\/rfc2045",
             "url": "classes/CodeIgniter-Validation-FormatRules.html#method_valid_base64"
         },                {
             "fqsen": "\\CodeIgniter\\Validation\\FormatRules\u003A\u003Avalid_json\u0028\u0029",
             "name": "valid_json",
-            "summary": "Valid\u0020JSON",
+            "summary": "",
             "url": "classes/CodeIgniter-Validation-FormatRules.html#method_valid_json"
         },                {
             "fqsen": "\\CodeIgniter\\Validation\\FormatRules\u003A\u003Avalid_email\u0028\u0029",
@@ -27168,7 +27168,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\CodeIgniter\\Validation\\Rules\u003A\u003Agreater_than\u0028\u0029",
             "name": "greater_than",
-            "summary": "Greater\u0020than",
+            "summary": "",
             "url": "classes/CodeIgniter-Validation-Rules.html#method_greater_than"
         },                {
             "fqsen": "\\CodeIgniter\\Validation\\Rules\u003A\u003Agreater_than_equal_to\u0028\u0029",
@@ -27198,7 +27198,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\CodeIgniter\\Validation\\Rules\u003A\u003Aless_than\u0028\u0029",
             "name": "less_than",
-            "summary": "Less\u0020than",
+            "summary": "",
             "url": "classes/CodeIgniter-Validation-Rules.html#method_less_than"
         },                {
             "fqsen": "\\CodeIgniter\\Validation\\Rules\u003A\u003Aless_than_equal_to\u0028\u0029",
@@ -27373,7 +27373,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\CodeIgniter\\Validation\\StrictRules\\FormatRules\u003A\u003Aalpha_numeric\u0028\u0029",
             "name": "alpha_numeric",
-            "summary": "Alphanumeric",
+            "summary": "",
             "url": "classes/CodeIgniter-Validation-StrictRules-FormatRules.html#method_alpha_numeric"
         },                {
             "fqsen": "\\CodeIgniter\\Validation\\StrictRules\\FormatRules\u003A\u003Aalpha_numeric_space\u0028\u0029",
@@ -27428,12 +27428,12 @@ Search.appendIndex(
         },                {
             "fqsen": "\\CodeIgniter\\Validation\\StrictRules\\FormatRules\u003A\u003Avalid_base64\u0028\u0029",
             "name": "valid_base64",
-            "summary": "Valid\u0020Base64",
+            "summary": "Tests\u0020a\u0020string\u0020for\u0020characters\u0020outside\u0020of\u0020the\u0020Base64\u0020alphabet\nas\u0020defined\u0020by\u0020RFC\u00202045\u0020http\u003A\/\/www.faqs.org\/rfcs\/rfc2045",
             "url": "classes/CodeIgniter-Validation-StrictRules-FormatRules.html#method_valid_base64"
         },                {
             "fqsen": "\\CodeIgniter\\Validation\\StrictRules\\FormatRules\u003A\u003Avalid_json\u0028\u0029",
             "name": "valid_json",
-            "summary": "Valid\u0020JSON",
+            "summary": "",
             "url": "classes/CodeIgniter-Validation-StrictRules-FormatRules.html#method_valid_json"
         },                {
             "fqsen": "\\CodeIgniter\\Validation\\StrictRules\\FormatRules\u003A\u003Avalid_email\u0028\u0029",
@@ -27498,7 +27498,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\CodeIgniter\\Validation\\StrictRules\\Rules\u003A\u003Agreater_than\u0028\u0029",
             "name": "greater_than",
-            "summary": "Greater\u0020than",
+            "summary": "",
             "url": "classes/CodeIgniter-Validation-StrictRules-Rules.html#method_greater_than"
         },                {
             "fqsen": "\\CodeIgniter\\Validation\\StrictRules\\Rules\u003A\u003Agreater_than_equal_to\u0028\u0029",
@@ -27523,7 +27523,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\CodeIgniter\\Validation\\StrictRules\\Rules\u003A\u003Aless_than\u0028\u0029",
             "name": "less_than",
-            "summary": "Less\u0020than",
+            "summary": "",
             "url": "classes/CodeIgniter-Validation-StrictRules-Rules.html#method_less_than"
         },                {
             "fqsen": "\\CodeIgniter\\Validation\\StrictRules\\Rules\u003A\u003Aless_than_equal_to\u0028\u0029",
@@ -28463,7 +28463,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\CodeIgniter\\View\\Table\u003A\u003A_prepArgs\u0028\u0029",
             "name": "_prepArgs",
-            "summary": "Prep\u0020Args",
+            "summary": "Ensures\u0020a\u0020standard\u0020associative\u0020array\u0020format\u0020for\u0020all\u0020cell\u0020data",
             "url": "classes/CodeIgniter-View-Table.html#method__prepArgs"
         },                {
             "fqsen": "\\CodeIgniter\\View\\Table\u003A\u003AsetCaption\u0028\u0029",
@@ -28493,12 +28493,12 @@ Search.appendIndex(
         },                {
             "fqsen": "\\CodeIgniter\\View\\Table\u003A\u003A_compileTemplate\u0028\u0029",
             "name": "_compileTemplate",
-            "summary": "Compile\u0020Template",
+            "summary": "",
             "url": "classes/CodeIgniter-View-Table.html#method__compileTemplate"
         },                {
             "fqsen": "\\CodeIgniter\\View\\Table\u003A\u003A_defaultTemplate\u0028\u0029",
             "name": "_defaultTemplate",
-            "summary": "Default\u0020Template",
+            "summary": "",
             "url": "classes/CodeIgniter-View-Table.html#method__defaultTemplate"
         },                {
             "fqsen": "\\CodeIgniter\\View\\Table\u003A\u003A\u0024rows",
