@@ -21306,6 +21306,11 @@ Search.appendIndex(
             "summary": "Returns\u0020the\u0020first\u0020row\u0020of\u0020the\u0020result\u0020set.",
             "url": "classes/CodeIgniter-Model.html#method_doFirst"
         },                {
+            "fqsen": "\\CodeIgniter\\Model\u003A\u003AgetReadResult\u0028\u0029",
+            "name": "getReadResult",
+            "summary": "",
+            "url": "classes/CodeIgniter-Model.html#method_getReadResult"
+        },                {
             "fqsen": "\\CodeIgniter\\Model\u003A\u003AdoInsert\u0028\u0029",
             "name": "doInsert",
             "summary": "Inserts\u0020data\u0020into\u0020the\u0020current\u0020database.",
