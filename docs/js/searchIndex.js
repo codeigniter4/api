@@ -8126,6 +8126,16 @@ Search.appendIndex(
             "summary": "Checker\u0020for\u0020properties\u0020existence.",
             "url": "classes/CodeIgniter-Database-BaseConnection.html#method___isset"
         },                {
+            "fqsen": "\\CodeIgniter\\Database\\BaseConnection\u003A\u003A__debugInfo\u0028\u0029",
+            "name": "__debugInfo",
+            "summary": "",
+            "url": "classes/CodeIgniter-Database-BaseConnection.html#method___debugInfo"
+        },                {
+            "fqsen": "\\CodeIgniter\\Database\\BaseConnection\u003A\u003AmaskCredentials\u0028\u0029",
+            "name": "maskCredentials",
+            "summary": "",
+            "url": "classes/CodeIgniter-Database-BaseConnection.html#method_maskCredentials"
+        },                {
             "fqsen": "\\CodeIgniter\\Database\\BaseConnection\u003A\u003A\u0024propertyBuiltinTypesCache",
             "name": "propertyBuiltinTypesCache",
             "summary": "Cached\u0020builtin\u0020type\u0020names\u0020per\u0020class\/property.",
