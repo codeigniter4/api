@@ -4273,27 +4273,27 @@ Search.appendIndex(
         },                {
             "fqsen": "\\CodeIgniter\\Commands\\Server\\Serve\u003A\u003A\u0024group",
             "name": "group",
-            "summary": "Group",
+            "summary": "The\u0020group\u0020the\u0020command\u0020is\u0020lumped\u0020under\nwhen\u0020listing\u0020commands.",
             "url": "classes/CodeIgniter-Commands-Server-Serve.html#property_group"
         },                {
             "fqsen": "\\CodeIgniter\\Commands\\Server\\Serve\u003A\u003A\u0024name",
             "name": "name",
-            "summary": "Name",
+            "summary": "The\u0020Command\u0027s\u0020name",
             "url": "classes/CodeIgniter-Commands-Server-Serve.html#property_name"
         },                {
             "fqsen": "\\CodeIgniter\\Commands\\Server\\Serve\u003A\u003A\u0024description",
             "name": "description",
-            "summary": "Description",
+            "summary": "the\u0020Command\u0027s\u0020short\u0020description",
             "url": "classes/CodeIgniter-Commands-Server-Serve.html#property_description"
         },                {
             "fqsen": "\\CodeIgniter\\Commands\\Server\\Serve\u003A\u003A\u0024usage",
             "name": "usage",
-            "summary": "Usage",
+            "summary": "the\u0020Command\u0027s\u0020usage\u0020description",
             "url": "classes/CodeIgniter-Commands-Server-Serve.html#property_usage"
         },                {
             "fqsen": "\\CodeIgniter\\Commands\\Server\\Serve\u003A\u003A\u0024arguments",
             "name": "arguments",
-            "summary": "Arguments",
+            "summary": "the\u0020Command\u0027s\u0020Arguments\u0020description",
             "url": "classes/CodeIgniter-Commands-Server-Serve.html#property_arguments"
         },                {
             "fqsen": "\\CodeIgniter\\Commands\\Server\\Serve\u003A\u003A\u0024portOffset",
@@ -4308,7 +4308,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\CodeIgniter\\Commands\\Server\\Serve\u003A\u003A\u0024options",
             "name": "options",
-            "summary": "Options",
+            "summary": "the\u0020Command\u0027s\u0020options\u0020description",
             "url": "classes/CodeIgniter-Commands-Server-Serve.html#property_options"
         },                {
             "fqsen": "\\CodeIgniter\\Commands\\Translation\\LocalizationFinder",
@@ -7658,7 +7658,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\CodeIgniter\\Database\\BaseBuilder\u003A\u003A\u0024QBWhereGroupCount",
             "name": "QBWhereGroupCount",
-            "summary": "QB\u0020WHERE\u0020group\u0020count",
+            "summary": "",
             "url": "classes/CodeIgniter-Database-BaseBuilder.html#property_QBWhereGroupCount"
         },                {
             "fqsen": "\\CodeIgniter\\Database\\BaseBuilder\u003A\u003A\u0024QBIgnore",
@@ -7683,7 +7683,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\CodeIgniter\\Database\\BaseBuilder\u003A\u003A\u0024countString",
             "name": "countString",
-            "summary": "COUNT\u0020string",
+            "summary": "",
             "url": "classes/CodeIgniter-Database-BaseBuilder.html#property_countString"
         },                {
             "fqsen": "\\CodeIgniter\\Database\\BaseBuilder\u003A\u003A\u0024binds",
@@ -8143,17 +8143,17 @@ Search.appendIndex(
         },                {
             "fqsen": "\\CodeIgniter\\Database\\BaseConnection\u003A\u003A\u0024hostname",
             "name": "hostname",
-            "summary": "Hostname",
+            "summary": "",
             "url": "classes/CodeIgniter-Database-BaseConnection.html#property_hostname"
         },                {
             "fqsen": "\\CodeIgniter\\Database\\BaseConnection\u003A\u003A\u0024username",
             "name": "username",
-            "summary": "Username",
+            "summary": "",
             "url": "classes/CodeIgniter-Database-BaseConnection.html#property_username"
         },                {
             "fqsen": "\\CodeIgniter\\Database\\BaseConnection\u003A\u003A\u0024password",
             "name": "password",
-            "summary": "Password",
+            "summary": "",
             "url": "classes/CodeIgniter-Database-BaseConnection.html#property_password"
         },                {
             "fqsen": "\\CodeIgniter\\Database\\BaseConnection\u003A\u003A\u0024database",
@@ -8168,7 +8168,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\CodeIgniter\\Database\\BaseConnection\u003A\u003A\u0024subdriver",
             "name": "subdriver",
-            "summary": "Sub\u002Ddriver",
+            "summary": "",
             "url": "classes/CodeIgniter-Database-BaseConnection.html#property_subdriver"
         },                {
             "fqsen": "\\CodeIgniter\\Database\\BaseConnection\u003A\u003A\u0024DBPrefix",
@@ -8233,7 +8233,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\CodeIgniter\\Database\\BaseConnection\u003A\u003A\u0024resultID",
             "name": "resultID",
-            "summary": "Result\u0020ID",
+            "summary": "",
             "url": "classes/CodeIgniter-Database-BaseConnection.html#property_resultID"
         },                {
             "fqsen": "\\CodeIgniter\\Database\\BaseConnection\u003A\u003A\u0024reservedIdentifiers",
@@ -8298,7 +8298,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\CodeIgniter\\Database\\BaseConnection\u003A\u003A\u0024queryClass",
             "name": "queryClass",
-            "summary": "Query\u0020Class",
+            "summary": "",
             "url": "classes/CodeIgniter-Database-BaseConnection.html#property_queryClass"
         },                {
             "fqsen": "\\CodeIgniter\\Database\\BaseConnection\u003A\u003A\u0024dateFormat",
@@ -9058,7 +9058,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\CodeIgniter\\Database\\Forge\u003A\u003A\u0024primaryKeys",
             "name": "primaryKeys",
-            "summary": "Primary\u0020keys.",
+            "summary": "",
             "url": "classes/CodeIgniter-Database-Forge.html#property_primaryKeys"
         },                {
             "fqsen": "\\CodeIgniter\\Database\\Forge\u003A\u003A\u0024foreignKeys",
@@ -9858,7 +9858,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\CodeIgniter\\Database\\OCI8\\Builder\u003A\u003A\u0024countString",
             "name": "countString",
-            "summary": "COUNT\u0020string",
+            "summary": "",
             "url": "classes/CodeIgniter-Database-OCI8-Builder.html#property_countString"
         },                {
             "fqsen": "\\CodeIgniter\\Database\\OCI8\\Connection",
@@ -10048,7 +10048,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\CodeIgniter\\Database\\OCI8\\Connection\u003A\u003A\u0024cursorId",
             "name": "cursorId",
-            "summary": "Cursor\u0020ID",
+            "summary": "",
             "url": "classes/CodeIgniter-Database-OCI8-Connection.html#property_cursorId"
         },                {
             "fqsen": "\\CodeIgniter\\Database\\OCI8\\Connection\u003A\u003A\u0024lastInsertedTableName",
@@ -12438,7 +12438,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\CodeIgniter\\DataConverter\\DataConverter\u003A\u003A\u0024dataCaster",
             "name": "dataCaster",
-            "summary": "The\u0020data\u0020caster.",
+            "summary": "",
             "url": "classes/CodeIgniter-DataConverter-DataConverter.html#property_dataCaster"
         },                {
             "fqsen": "\\CodeIgniter\\DataConverter\\DataConverter\u003A\u003A\u0024typeFields",
@@ -12683,7 +12683,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\CodeIgniter\\Debug\\Exceptions\u003A\u003A\u0024request",
             "name": "request",
-            "summary": "The\u0020request.",
+            "summary": "",
             "url": "classes/CodeIgniter-Debug-Exceptions.html#property_request"
         },                {
             "fqsen": "\\CodeIgniter\\Debug\\Exceptions\u003A\u003A\u0024response",
@@ -13848,7 +13848,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\CodeIgniter\\Email\\Email\u003A\u003A\u0024recipients",
             "name": "recipients",
-            "summary": "Recipients",
+            "summary": "",
             "url": "classes/CodeIgniter-Email-Email.html#property_recipients"
         },                {
             "fqsen": "\\CodeIgniter\\Email\\Email\u003A\u003A\u0024CCArray",
@@ -14408,7 +14408,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\CodeIgniter\\Entity\\Entity\u003A\u003A\u0024dataCaster",
             "name": "dataCaster",
-            "summary": "The\u0020data\u0020caster.",
+            "summary": "",
             "url": "classes/CodeIgniter-Entity-Entity.html#property_dataCaster"
         },                {
             "fqsen": "\\CodeIgniter\\Entity\\Entity\u003A\u003AjsonSerialize\u0028\u0029",
@@ -17893,7 +17893,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\CodeIgniter\\HTTP\\IncomingRequest\u003A\u003A\u0024negotiator",
             "name": "negotiator",
-            "summary": "Negotiator",
+            "summary": "",
             "url": "classes/CodeIgniter-HTTP-IncomingRequest.html#property_negotiator"
         },                {
             "fqsen": "\\CodeIgniter\\HTTP\\IncomingRequest\u003A\u003A\u0024defaultLocale",
@@ -17958,7 +17958,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\CodeIgniter\\HTTP\\Message\u003A\u003A\u0024protocolVersion",
             "name": "protocolVersion",
-            "summary": "Protocol\u0020version",
+            "summary": "",
             "url": "classes/CodeIgniter-HTTP-Message.html#property_protocolVersion"
         },                {
             "fqsen": "\\CodeIgniter\\HTTP\\Message\u003A\u003A\u0024validProtocolVersions",
@@ -18263,7 +18263,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\CodeIgniter\\HTTP\\Negotiate\u003A\u003A\u0024request",
             "name": "request",
-            "summary": "Request",
+            "summary": "",
             "url": "classes/CodeIgniter-HTTP-Negotiate.html#property_request"
         },                {
             "fqsen": "\\CodeIgniter\\HTTP\\OutgoingRequest",
@@ -19893,42 +19893,42 @@ Search.appendIndex(
         },                {
             "fqsen": "\\CodeIgniter\\I18n\\TimeDifference\u003A\u003A\u0024eras",
             "name": "eras",
-            "summary": "Eras.",
+            "summary": "",
             "url": "classes/CodeIgniter-I18n-TimeDifference.html#property_eras"
         },                {
             "fqsen": "\\CodeIgniter\\I18n\\TimeDifference\u003A\u003A\u0024years",
             "name": "years",
-            "summary": "Years.",
+            "summary": "",
             "url": "classes/CodeIgniter-I18n-TimeDifference.html#property_years"
         },                {
             "fqsen": "\\CodeIgniter\\I18n\\TimeDifference\u003A\u003A\u0024months",
             "name": "months",
-            "summary": "Months.",
+            "summary": "",
             "url": "classes/CodeIgniter-I18n-TimeDifference.html#property_months"
         },                {
             "fqsen": "\\CodeIgniter\\I18n\\TimeDifference\u003A\u003A\u0024weeks",
             "name": "weeks",
-            "summary": "Weeks.",
+            "summary": "",
             "url": "classes/CodeIgniter-I18n-TimeDifference.html#property_weeks"
         },                {
             "fqsen": "\\CodeIgniter\\I18n\\TimeDifference\u003A\u003A\u0024days",
             "name": "days",
-            "summary": "Days.",
+            "summary": "",
             "url": "classes/CodeIgniter-I18n-TimeDifference.html#property_days"
         },                {
             "fqsen": "\\CodeIgniter\\I18n\\TimeDifference\u003A\u003A\u0024hours",
             "name": "hours",
-            "summary": "Hours.",
+            "summary": "",
             "url": "classes/CodeIgniter-I18n-TimeDifference.html#property_hours"
         },                {
             "fqsen": "\\CodeIgniter\\I18n\\TimeDifference\u003A\u003A\u0024minutes",
             "name": "minutes",
-            "summary": "Minutes.",
+            "summary": "",
             "url": "classes/CodeIgniter-I18n-TimeDifference.html#property_minutes"
         },                {
             "fqsen": "\\CodeIgniter\\I18n\\TimeDifference\u003A\u003A\u0024seconds",
             "name": "seconds",
-            "summary": "Seconds.",
+            "summary": "",
             "url": "classes/CodeIgniter-I18n-TimeDifference.html#property_seconds"
         },                {
             "fqsen": "\\CodeIgniter\\I18n\\TimeDifference\u003A\u003A\u0024difference",
@@ -20603,12 +20603,12 @@ Search.appendIndex(
         },                {
             "fqsen": "\\CodeIgniter\\Images\\Handlers\\BaseHandler\u003A\u003A\u0024xAxis",
             "name": "xAxis",
-            "summary": "X\u002Daxis.",
+            "summary": "",
             "url": "classes/CodeIgniter-Images-Handlers-BaseHandler.html#property_xAxis"
         },                {
             "fqsen": "\\CodeIgniter\\Images\\Handlers\\BaseHandler\u003A\u003A\u0024yAxis",
             "name": "yAxis",
-            "summary": "Y\u002Daxis.",
+            "summary": "",
             "url": "classes/CodeIgniter-Images-Handlers-BaseHandler.html#property_yAxis"
         },                {
             "fqsen": "\\CodeIgniter\\Images\\Handlers\\BaseHandler\u003A\u003A\u0024masterDim",
@@ -21013,7 +21013,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\CodeIgniter\\Log\\Handlers\\BaseHandler\u003A\u003A\u0024handles",
             "name": "handles",
-            "summary": "Handles",
+            "summary": "",
             "url": "classes/CodeIgniter-Log-Handlers-BaseHandler.html#property_handles"
         },                {
             "fqsen": "\\CodeIgniter\\Log\\Handlers\\BaseHandler\u003A\u003A\u0024dateFormat",
@@ -21238,7 +21238,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\CodeIgniter\\Log\\Logger\u003A\u003A\u0024filePermissions",
             "name": "filePermissions",
-            "summary": "File\u0020permissions",
+            "summary": "",
             "url": "classes/CodeIgniter-Log-Logger.html#property_filePermissions"
         },                {
             "fqsen": "\\CodeIgniter\\Log\\Logger\u003A\u003A\u0024dateFormat",
@@ -23083,7 +23083,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\CodeIgniter\\Router\\RouteCollection\u003A\u003A\u0024currentSubdomain",
             "name": "currentSubdomain",
-            "summary": "The\u0020current\u0020subdomain.",
+            "summary": "",
             "url": "classes/CodeIgniter-Router-RouteCollection.html#property_currentSubdomain"
         },                {
             "fqsen": "\\CodeIgniter\\Router\\RouteCollection\u003A\u003A\u0024currentOptions",
@@ -23938,12 +23938,12 @@ Search.appendIndex(
         },                {
             "fqsen": "\\CodeIgniter\\Session\\Handlers\\BaseHandler\u003A\u003A\u0024cookieDomain",
             "name": "cookieDomain",
-            "summary": "Cookie\u0020domain.",
+            "summary": "",
             "url": "classes/CodeIgniter-Session-Handlers-BaseHandler.html#property_cookieDomain"
         },                {
             "fqsen": "\\CodeIgniter\\Session\\Handlers\\BaseHandler\u003A\u003A\u0024cookiePath",
             "name": "cookiePath",
-            "summary": "Cookie\u0020path.",
+            "summary": "",
             "url": "classes/CodeIgniter-Session-Handlers-BaseHandler.html#property_cookiePath"
         },                {
             "fqsen": "\\CodeIgniter\\Session\\Handlers\\BaseHandler\u003A\u003A\u0024cookieSecure",
@@ -24183,7 +24183,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\CodeIgniter\\Session\\Handlers\\FileHandler\u003A\u003A\u0024fileHandle",
             "name": "fileHandle",
-            "summary": "The\u0020file\u0020handle.",
+            "summary": "",
             "url": "classes/CodeIgniter-Session-Handlers-FileHandler.html#property_fileHandle"
         },                {
             "fqsen": "\\CodeIgniter\\Session\\Handlers\\FileHandler\u003A\u003A\u0024filePath",
@@ -24268,12 +24268,12 @@ Search.appendIndex(
         },                {
             "fqsen": "\\CodeIgniter\\Session\\Handlers\\MemcachedHandler\u003A\u003A\u0024keyPrefix",
             "name": "keyPrefix",
-            "summary": "Key\u0020prefix.",
+            "summary": "",
             "url": "classes/CodeIgniter-Session-Handlers-MemcachedHandler.html#property_keyPrefix"
         },                {
             "fqsen": "\\CodeIgniter\\Session\\Handlers\\MemcachedHandler\u003A\u003A\u0024lockKey",
             "name": "lockKey",
-            "summary": "Lock\u0020key",
+            "summary": "",
             "url": "classes/CodeIgniter-Session-Handlers-MemcachedHandler.html#property_lockKey"
         },                {
             "fqsen": "\\CodeIgniter\\Session\\Handlers\\MemcachedHandler\u003A\u003A\u0024sessionExpiration",
@@ -24358,12 +24358,12 @@ Search.appendIndex(
         },                {
             "fqsen": "\\CodeIgniter\\Session\\Handlers\\RedisHandler\u003A\u003A\u0024keyPrefix",
             "name": "keyPrefix",
-            "summary": "Key\u0020prefix.",
+            "summary": "",
             "url": "classes/CodeIgniter-Session-Handlers-RedisHandler.html#property_keyPrefix"
         },                {
             "fqsen": "\\CodeIgniter\\Session\\Handlers\\RedisHandler\u003A\u003A\u0024lockKey",
             "name": "lockKey",
-            "summary": "Lock\u0020key.",
+            "summary": "",
             "url": "classes/CodeIgniter-Session-Handlers-RedisHandler.html#property_lockKey"
         },                {
             "fqsen": "\\CodeIgniter\\Session\\Handlers\\RedisHandler\u003A\u003A\u0024keyExists",
@@ -25068,12 +25068,12 @@ Search.appendIndex(
         },                {
             "fqsen": "\\CodeIgniter\\Test\\ControllerTestTrait\u003A\u003A\u0024request",
             "name": "request",
-            "summary": "Request.",
+            "summary": "",
             "url": "classes/CodeIgniter-Test-ControllerTestTrait.html#property_request"
         },                {
             "fqsen": "\\CodeIgniter\\Test\\ControllerTestTrait\u003A\u003A\u0024response",
             "name": "response",
-            "summary": "Response.",
+            "summary": "",
             "url": "classes/CodeIgniter-Test-ControllerTestTrait.html#property_response"
         },                {
             "fqsen": "\\CodeIgniter\\Test\\ControllerTestTrait\u003A\u003A\u0024logger",
@@ -26638,12 +26638,12 @@ Search.appendIndex(
         },                {
             "fqsen": "\\CodeIgniter\\Test\\TestResponse\u003A\u003A\u0024request",
             "name": "request",
-            "summary": "The\u0020request.",
+            "summary": "",
             "url": "classes/CodeIgniter-Test-TestResponse.html#property_request"
         },                {
             "fqsen": "\\CodeIgniter\\Test\\TestResponse\u003A\u003A\u0024response",
             "name": "response",
-            "summary": "The\u0020response.",
+            "summary": "",
             "url": "classes/CodeIgniter-Test-TestResponse.html#property_response"
         },                {
             "fqsen": "\\CodeIgniter\\Test\\TestResponse\u003A\u003AisOK\u0028\u0029",
