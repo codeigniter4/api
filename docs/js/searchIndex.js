@@ -41,6 +41,11 @@ Search.appendIndex(
             "summary": "",
             "url": "classes/CodeIgniter-API-BaseTransformer.html#method___construct"
         },                {
+            "fqsen": "\\CodeIgniter\\API\\BaseTransformer\u003A\u003AparseListQueryParam\u0028\u0029",
+            "name": "parseListQueryParam",
+            "summary": "Converts\u0020a\u0020comma\u002Dseparated\u0020string\u0020or\u0020flat\u0020array\u0020query\u0020parameter\nto\u0020a\u0020list\u0020of\u0020trimmed\u0020values.",
+            "url": "classes/CodeIgniter-API-BaseTransformer.html#method_parseListQueryParam"
+        },                {
             "fqsen": "\\CodeIgniter\\API\\BaseTransformer\u003A\u003AtoArray\u0028\u0029",
             "name": "toArray",
             "summary": "Converts\u0020the\u0020resource\u0020to\u0020an\u0020array\u0020representation.",

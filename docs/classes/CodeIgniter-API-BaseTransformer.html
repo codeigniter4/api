@@ -278,7 +278,7 @@
         <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="system/API/BaseTransformer.php"><a href="files/system-api-basetransformer.html"><abbr title="system/API/BaseTransformer.php">BaseTransformer.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">55</span>
+    <span class="phpdocumentor-element-found-in__line">60</span>
 
     </aside>
 
@@ -290,13 +290,17 @@ and provides helper methods for conditional inclusion/exclusion of values.</p>
 <p>Supports the following query variables from the request:</p>
 <ul>
 <li>fields: Comma-separated list of fields to include in the response
-(e.g., ?fields=id,name,email)
-If not provided, all fields from toArray() are included.</li>
+(e.g., ?fields=id,name,email) or an array of field names
+(e.g., ?fields[]=id&amp;fields[]=name&amp;fields[]=email)
+Values are trimmed. If not provided, all fields from toArray() are included.</li>
 <li>include: Comma-separated list of related resources to include
-(e.g., ?include=posts,comments)
-This looks for methods named <code class="prettyprint">include{Resource}()</code> on the transformer,
+(e.g., ?include=posts,comments) or an array of resource names
+(e.g., ?include[]=posts&amp;include[]=comments)
+Values are trimmed. This looks for methods named <code class="prettyprint">include{Resource}()</code> on the transformer,
 and calls them to get the related data, which are added as a new key to the output.</li>
 </ul>
+<p>Arrays containing non-string entries (e.g., ?fields[][]=id) are rejected
+with an ApiException.</p>
 <p>Example:</p>
 <p>class UserTransformer extends BaseTransformer
 {
@@ -445,6 +449,14 @@ calls the corresponding include{Resource} methods to add related data.</dd>
 </dt>
 <dd>Limits the given data array to only the fields specified</dd>
 
+            <dt class="phpdocumentor-table-of-contents__entry -method -private">
+    <a class="" href="classes/CodeIgniter-API-BaseTransformer.html#method_parseListQueryParam">parseListQueryParam()</a>
+    <span>
+                                &nbsp;: array&lt;int, string&gt;|null    </span>
+</dt>
+<dd>Converts a comma-separated string or flat array query parameter
+to a list of trimmed values.</dd>
+
     </dl>
 
 
@@ -475,7 +487,7 @@ calls the corresponding include{Resource} methods to add related data.</dd>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="system/API/BaseTransformer.php"><a href="files/system-api-basetransformer.html"><abbr title="system/API/BaseTransformer.php">BaseTransformer.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">72</span>
+    <span class="phpdocumentor-element-found-in__line">77</span>
 
     </aside>
 
@@ -512,7 +524,7 @@ calls the corresponding include{Resource} methods to add related data.</dd>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="system/API/BaseTransformer.php"><a href="files/system-api-basetransformer.html"><abbr title="system/API/BaseTransformer.php">BaseTransformer.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">60</span>
+    <span class="phpdocumentor-element-found-in__line">65</span>
 
     </aside>
 
@@ -550,7 +562,7 @@ calls the corresponding include{Resource} methods to add related data.</dd>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="system/API/BaseTransformer.php"><a href="files/system-api-basetransformer.html"><abbr title="system/API/BaseTransformer.php">BaseTransformer.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">65</span>
+    <span class="phpdocumentor-element-found-in__line">70</span>
 
     </aside>
 
@@ -587,7 +599,7 @@ calls the corresponding include{Resource} methods to add related data.</dd>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="system/API/BaseTransformer.php"><a href="files/system-api-basetransformer.html"><abbr title="system/API/BaseTransformer.php">BaseTransformer.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">70</span>
+    <span class="phpdocumentor-element-found-in__line">75</span>
 
     </aside>
 
@@ -624,7 +636,7 @@ calls the corresponding include{Resource} methods to add related data.</dd>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="system/API/BaseTransformer.php"><a href="files/system-api-basetransformer.html"><abbr title="system/API/BaseTransformer.php">BaseTransformer.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">75</span>
+    <span class="phpdocumentor-element-found-in__line">80</span>
 
     </aside>
 
@@ -666,7 +678,7 @@ calls the corresponding include{Resource} methods to add related data.</dd>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="system/API/BaseTransformer.php"><a href="files/system-api-basetransformer.html"><abbr title="system/API/BaseTransformer.php">BaseTransformer.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">74</span>
+    <span class="phpdocumentor-element-found-in__line">79</span>
 
     </aside>
 
@@ -710,7 +722,7 @@ calls the corresponding include{Resource} methods to add related data.</dd>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="system/API/BaseTransformer.php"><a href="files/system-api-basetransformer.html"><abbr title="system/API/BaseTransformer.php">BaseTransformer.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">104</span>
+    <span class="phpdocumentor-element-found-in__line">142</span>
 
     </aside>
 
@@ -764,7 +776,7 @@ API-safe resource representation.</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="system/API/BaseTransformer.php"><a href="files/system-api-basetransformer.html"><abbr title="system/API/BaseTransformer.php">BaseTransformer.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">110</span>
+    <span class="phpdocumentor-element-found-in__line">148</span>
 
     </aside>
 
@@ -814,7 +826,7 @@ the $this-&gt;toArray().</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="system/API/BaseTransformer.php"><a href="files/system-api-basetransformer.html"><abbr title="system/API/BaseTransformer.php">BaseTransformer.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">134</span>
+    <span class="phpdocumentor-element-found-in__line">172</span>
 
     </aside>
 
@@ -866,7 +878,7 @@ in the transformed output.</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="system/API/BaseTransformer.php"><a href="files/system-api-basetransformer.html"><abbr title="system/API/BaseTransformer.php">BaseTransformer.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">146</span>
+    <span class="phpdocumentor-element-found-in__line">184</span>
 
     </aside>
 
@@ -908,7 +920,7 @@ Return null to allow all fields from toArray().</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="system/API/BaseTransformer.php"><a href="files/system-api-basetransformer.html"><abbr title="system/API/BaseTransformer.php">BaseTransformer.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">159</span>
+    <span class="phpdocumentor-element-found-in__line">197</span>
 
     </aside>
 
@@ -951,7 +963,7 @@ Return an empty array to disable all includes.</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="system/API/BaseTransformer.php"><a href="files/system-api-basetransformer.html"><abbr title="system/API/BaseTransformer.php">BaseTransformer.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">201</span>
+    <span class="phpdocumentor-element-found-in__line">239</span>
 
     </aside>
 
@@ -1001,7 +1013,7 @@ calls the corresponding include{Resource} methods to add related data.</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="system/API/BaseTransformer.php"><a href="files/system-api-basetransformer.html"><abbr title="system/API/BaseTransformer.php">BaseTransformer.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">173</span>
+    <span class="phpdocumentor-element-found-in__line">211</span>
 
     </aside>
 
@@ -1050,6 +1062,79 @@ calls the corresponding include{Resource} methods to add related data.</p>
             </section>
 
 </article>
+                    <article
+        class="phpdocumentor-element
+            -method
+            -private
+                                                        "
+>
+    <h4 class="phpdocumentor-element__name" id="method_parseListQueryParam">
+        parseListQueryParam()
+        <a href="classes/CodeIgniter-API-BaseTransformer.html#method_parseListQueryParam" class="headerlink"><i class="fas fa-link"></i></a>
+
+    </h4>
+    <aside class="phpdocumentor-element-found-in">
+    <abbr class="phpdocumentor-element-found-in__file" title="system/API/BaseTransformer.php"><a href="files/system-api-basetransformer.html"><abbr title="system/API/BaseTransformer.php">BaseTransformer.php</abbr></a></abbr>
+    :
+    <span class="phpdocumentor-element-found-in__line">108</span>
+
+    </aside>
+
+        <p class="phpdocumentor-summary">Converts a comma-separated string or flat array query parameter
+to a list of trimmed values.</p>
+
+    <code class="phpdocumentor-code phpdocumentor-signature ">
+    <span class="phpdocumentor-signature__visibility">private</span>
+                    <span class="phpdocumentor-signature__name">parseListQueryParam</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__type">mixed&nbsp;</span><span class="phpdocumentor-signature__argument__name">$value</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__type">"fields"|"include"&nbsp;</span><span class="phpdocumentor-signature__argument__name">$name</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">array&lt;int, string&gt;|null</span></code>
+
+    <div class="phpdocumentor-label-line">
+        </div>
+    
+    
+        <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
+    <dl class="phpdocumentor-argument-list">
+                    <dt class="phpdocumentor-argument-list__entry">
+                <span class="phpdocumentor-argument-list__argument__name">$value</span>
+                : <span class="phpdocumentor-argument-list__argument__type">mixed</span>
+                            </dt>
+            <dd class="phpdocumentor-argument-list__definition">
+                
+            </dd>
+                    <dt class="phpdocumentor-argument-list__entry">
+                <span class="phpdocumentor-argument-list__argument__name">$name</span>
+                : <span class="phpdocumentor-argument-list__argument__type">"fields"|"include"</span>
+                            </dt>
+            <dd class="phpdocumentor-argument-list__definition">
+                
+            </dd>
+            </dl>
+
+    
+    <h5 class="phpdocumentor-tag-list__heading" id="method_parseListQueryParam_tags">
+        Tags
+        <a href="classes/CodeIgniter-API-BaseTransformer.html#method_parseListQueryParam_tags" class="headerlink"><i class="fas fa-link"></i></a>
+
+    </h5>
+    <dl class="phpdocumentor-tag-list">
+                    <dt class="phpdocumentor-tag-list__entry">
+                <span class="phpdocumentor-tag__name">throws</span>
+            </dt>
+                            <dd class="phpdocumentor-tag-list__definition">
+                                                                <span class="phpdocumentor-tag-link"><a href="classes/CodeIgniter-API-ApiException.html"><abbr title="\CodeIgniter\API\ApiException">ApiException</abbr></a></span>
+                                                                                        <section class="phpdocumentor-description"><p>When an array contains non-string entries</p>
+</section>
+
+                                    </dd>
+                        </dl>
+
+        
+    
+            <section>
+        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
+        <span class="phpdocumentor-signature__response_type">array&lt;int, string&gt;|null</span>
+            </section>
+
+</article>
             </section>
 
         
@@ -1091,6 +1176,7 @@ calls the corresponding include{Resource} methods to add related data.</p>
                                             <li class=""><a href="classes/CodeIgniter-API-BaseTransformer.html#method_getAllowedIncludes">getAllowedIncludes()</a></li>
                                             <li class=""><a href="classes/CodeIgniter-API-BaseTransformer.html#method_insertIncludes">insertIncludes()</a></li>
                                             <li class=""><a href="classes/CodeIgniter-API-BaseTransformer.html#method_limitFields">limitFields()</a></li>
+                                            <li class=""><a href="classes/CodeIgniter-API-BaseTransformer.html#method_parseListQueryParam">parseListQueryParam()</a></li>
                                     </ul>
             </li>
                     </ul>
