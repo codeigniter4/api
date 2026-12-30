@@ -24976,6 +24976,11 @@ Search.appendIndex(
             "summary": "Allows\u0020for\u0020directly\u0020setting\u0020the\u0020body\u0020to\u0020what\nit\u0020needs\u0020to\u0020be.",
             "url": "classes/CodeIgniter-Test-CIUnitTestCase.html#property_requestBody"
         },                {
+            "fqsen": "\\CodeIgniter\\Test\\CIUnitTestCase\u003A\u003A\u0024previousEventSimulation",
+            "name": "previousEventSimulation",
+            "summary": "",
+            "url": "classes/CodeIgniter-Test-CIUnitTestCase.html#property_previousEventSimulation"
+        },                {
             "fqsen": "\\CodeIgniter\\Test\\ConfigFromArrayTrait",
             "name": "ConfigFromArrayTrait",
             "summary": "",
