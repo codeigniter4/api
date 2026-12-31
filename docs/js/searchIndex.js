@@ -2436,6 +2436,11 @@ Search.appendIndex(
             "summary": "Input\u0020and\u0020Output\u0020for\u0020CLI.",
             "url": "classes/CodeIgniter-CLI-CLI.html#property_io"
         },                {
+            "fqsen": "\\CodeIgniter\\CLI\\CLI\u003A\u003A\u0024inProgress",
+            "name": "inProgress",
+            "summary": "Tracks\u0020the\u0020last\u0020step\u0020displayed\u0020by\u0020showProgress\u0028\u0029,\u0020or\u0020false\u0020when\u0020inactive.",
+            "url": "classes/CodeIgniter-CLI-CLI.html#property_inProgress"
+        },                {
             "fqsen": "\\CodeIgniter\\CLI\\Commands",
             "name": "Commands",
             "summary": "Core\u0020functionality\u0020for\u0020running,\u0020listing,\u0020etc\u0020commands.",
