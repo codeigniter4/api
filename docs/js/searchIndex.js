@@ -3411,6 +3411,11 @@ Search.appendIndex(
             "summary": "Make\u0020body\u0020for\u0020table",
             "url": "classes/CodeIgniter-Commands-Database-ShowTableInfo.html#method_makeTbodyForShowAllTables"
         },                {
+            "fqsen": "\\CodeIgniter\\Commands\\Database\\ShowTableInfo\u003A\u003AskipMissingTable\u0028\u0029",
+            "name": "skipMissingTable",
+            "summary": "",
+            "url": "classes/CodeIgniter-Commands-Database-ShowTableInfo.html#method_skipMissingTable"
+        },                {
             "fqsen": "\\CodeIgniter\\Commands\\Database\\ShowTableInfo\u003A\u003AmakeTableRows\u0028\u0029",
             "name": "makeTableRows",
             "summary": "",
