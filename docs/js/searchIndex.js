@@ -2791,6 +2791,11 @@ Search.appendIndex(
             "summary": "Whether\u0020the\u0020process\u0020should\u0020continue\u0020running\u0020\u0028false\u0020\u003D\u0020termination\u0020requested\u0029.",
             "url": "classes/CodeIgniter-CLI-SignalTrait.html#property_running"
         },                {
+            "fqsen": "\\CodeIgniter\\CLI\\SignalTrait\u003A\u003A\u0024signalsToUnblock",
+            "name": "signalsToUnblock",
+            "summary": "",
+            "url": "classes/CodeIgniter-CLI-SignalTrait.html#property_signalsToUnblock"
+        },                {
             "fqsen": "\\CodeIgniter\\CLI\\SignalTrait\u003A\u003A\u0024registeredSignals",
             "name": "registeredSignals",
             "summary": "Array\u0020of\u0020registered\u0020signals.",
