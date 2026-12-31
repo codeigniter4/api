@@ -20386,6 +20386,11 @@ Search.appendIndex(
             "summary": "Thrown\u0020when\u0020the\u0020angle\u0020is\u0020undefined.",
             "url": "classes/CodeIgniter-Images-Exceptions-ImageException.html#method_forMissingAngle"
         },                {
+            "fqsen": "\\CodeIgniter\\Images\\Exceptions\\ImageException\u003A\u003AforMissingCropDimensions\u0028\u0029",
+            "name": "forMissingCropDimensions",
+            "summary": "Thrown\u0020when\u0020the\u0020crop\u0020width\u0020or\u0020height\u0020is\u0020missing.",
+            "url": "classes/CodeIgniter-Images-Exceptions-ImageException.html#method_forMissingCropDimensions"
+        },                {
             "fqsen": "\\CodeIgniter\\Images\\Exceptions\\ImageException\u003A\u003AforInvalidDirection\u0028\u0029",
             "name": "forInvalidDirection",
             "summary": "Thrown\u0020when\u0020the\u0020direction\u0020property\u0020is\u0020invalid.",
@@ -20468,7 +20473,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\CodeIgniter\\Images\\Handlers\\BaseHandler\u003A\u003Acrop\u0028\u0029",
             "name": "crop",
-            "summary": "Crops\u0020the\u0020image\u0020to\u0020the\u0020desired\u0020height\u0020and\u0020width.\u0020If\u0020one\u0020of\u0020the\u0020height\/width\u0020values\nis\u0020not\u0020provided,\u0020that\u0020value\u0020will\u0020be\u0020set\u0020the\u0020appropriate\u0020value\u0020based\u0020on\u0020offsets\u0020and\nimage\u0020dimensions.",
+            "summary": "Crops\u0020the\u0020image\u0020to\u0020the\u0020desired\u0020height\u0020and\u0020width.\u0020If\u0020one\u0020of\u0020the\u0020height\/width\u0020values\nis\u0020not\u0020provided,\u0020that\u0020value\u0020will\u0020only\u0020be\u0020calculated\u0020based\u0020on\u0020the\u0020image\u0020dimensions\nwhen\u0020\u0060\u0024maintainRatio\u0060\u0020is\u0020true.",
             "url": "classes/CodeIgniter-Images-Handlers-BaseHandler.html#method_crop"
         },                {
             "fqsen": "\\CodeIgniter\\Images\\Handlers\\BaseHandler\u003A\u003Aconvert\u0028\u0029",
@@ -20873,7 +20878,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\CodeIgniter\\Images\\ImageHandlerInterface\u003A\u003Acrop\u0028\u0029",
             "name": "crop",
-            "summary": "Crops\u0020the\u0020image\u0020to\u0020the\u0020desired\u0020height\u0020and\u0020width.\u0020If\u0020one\u0020of\u0020the\u0020height\/width\u0020values\nis\u0020not\u0020provided,\u0020that\u0020value\u0020will\u0020be\u0020set\u0020the\u0020appropriate\u0020value\u0020based\u0020on\u0020offsets\u0020and\nimage\u0020dimensions.",
+            "summary": "Crops\u0020the\u0020image\u0020to\u0020the\u0020desired\u0020height\u0020and\u0020width.\u0020If\u0020one\u0020of\u0020the\u0020height\/width\u0020values\nis\u0020not\u0020provided,\u0020that\u0020value\u0020will\u0020only\u0020be\u0020calculated\u0020based\u0020on\u0020the\u0020image\u0020dimensions\nwhen\u0020\u0060\u0024maintainRatio\u0060\u0020is\u0020true.",
             "url": "classes/CodeIgniter-Images-ImageHandlerInterface.html#method_crop"
         },                {
             "fqsen": "\\CodeIgniter\\Images\\ImageHandlerInterface\u003A\u003Aconvert\u0028\u0029",
