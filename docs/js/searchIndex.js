@@ -20346,6 +20346,11 @@ Search.appendIndex(
             "summary": "",
             "url": "classes/CodeIgniter-I18n-TimeTrait.html#method___unserialize"
         },                {
+            "fqsen": "\\CodeIgniter\\I18n\\TimeTrait\u003A\u003AconvertToTimezone\u0028\u0029",
+            "name": "convertToTimezone",
+            "summary": "",
+            "url": "classes/CodeIgniter-I18n-TimeTrait.html#method_convertToTimezone"
+        },                {
             "fqsen": "\\CodeIgniter\\I18n\\TimeTrait\u003A\u003A\u0024timezone",
             "name": "timezone",
             "summary": "",
