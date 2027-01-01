@@ -7906,6 +7906,11 @@ Search.appendIndex(
             "summary": "Reset\u0020transaction\u0020status\u0020\u002D\u0020to\u0020restart\u0020transactions\u0020after\u0020strict\u0020mode\u0020failure",
             "url": "classes/CodeIgniter-Database-BaseConnection.html#method_resetTransStatus"
         },                {
+            "fqsen": "\\CodeIgniter\\Database\\BaseConnection\u003A\u003AresetForWorkerMode\u0028\u0029",
+            "name": "resetForWorkerMode",
+            "summary": "Resets\u0020per\u002Drequest\u0020runtime\u0020state\u0020to\u0020the\u0020values\u0020the\u0020connection\u0020had\u0020right\nafter\u0020construction.",
+            "url": "classes/CodeIgniter-Database-BaseConnection.html#method_resetForWorkerMode"
+        },                {
             "fqsen": "\\CodeIgniter\\Database\\BaseConnection\u003A\u003A_transBegin\u0028\u0029",
             "name": "_transBegin",
             "summary": "Begin\u0020Transaction",
@@ -8156,6 +8161,11 @@ Search.appendIndex(
             "summary": "",
             "url": "classes/CodeIgniter-Database-BaseConnection.html#method_maskCredentials"
         },                {
+            "fqsen": "\\CodeIgniter\\Database\\BaseConnection\u003A\u003AWORKER_MODE_STATE",
+            "name": "WORKER_MODE_STATE",
+            "summary": "Connection\u0020properties\u0020reset\u0020between\u0020Worker\u0020Mode\u0020requests.",
+            "url": "classes/CodeIgniter-Database-BaseConnection.html#constant_WORKER_MODE_STATE"
+        },                {
             "fqsen": "\\CodeIgniter\\Database\\BaseConnection\u003A\u003A\u0024propertyBuiltinTypesCache",
             "name": "propertyBuiltinTypesCache",
             "summary": "Cached\u0020builtin\u0020type\u0020names\u0020per\u0020class\/property.",
@@ -8325,6 +8335,11 @@ Search.appendIndex(
             "name": "aliasedTables",
             "summary": "Array\u0020of\u0020table\u0020aliases.",
             "url": "classes/CodeIgniter-Database-BaseConnection.html#property_aliasedTables"
+        },                {
+            "fqsen": "\\CodeIgniter\\Database\\BaseConnection\u003A\u003A\u0024workerModeInitialState",
+            "name": "workerModeInitialState",
+            "summary": "Initial\u0020values\u0020of\u0020per\u002Drequest\u0020runtime\u0020state\u0020properties\u0020captured\u0020right\nafter\u0020construction,\u0020used\u0020by\u0020resetForWorkerMode\u0028\u0029.",
+            "url": "classes/CodeIgniter-Database-BaseConnection.html#property_workerModeInitialState"
         },                {
             "fqsen": "\\CodeIgniter\\Database\\BaseConnection\u003A\u003A\u0024queryClass",
             "name": "queryClass",
